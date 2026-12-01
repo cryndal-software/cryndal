@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyble — Android apps, free and open</title>
+<meta name="description" content="Skyble builds small, fast Android apps. Free to download, open source where possible.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    background: #0b1020;
+    color: #e8ecf6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 13px; flex: 0 0 auto;
+    background: linear-gradient(135deg, #4f8cff, #22d3ee);
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 22px; color: #06101f;
+  }
+  h1 { font-size: 30px; margin: 0; letter-spacing: -0.4px; }
+  .tag { color: #93a3c4; margin: 0 0 32px; font-size: 16px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.2px; color: #7f90b3; margin: 36px 0 12px; }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: #141b30; border: 1px solid #24304d; border-radius: 14px;
+    padding: 16px 18px; margin-bottom: 10px;
+  }
+  .card strong { display: block; font-size: 17px; }
+  .card span { color: #93a3c4; font-size: 14px; }
+  .soon { opacity: 0.55; }
+  .soon strong::after { content: " · coming"; font-size: 12px; color: #7f90b3; font-weight: 400; }
+  footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid #24304d; color: #7f90b3; font-size: 13px; }
+  a { color: #6ea8ff; }
+  p { margin: 0 0 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">S</div>
+    <h1>Skyble</h1>
+  </header>
+  <p class="tag">Small, fast Android apps. Free to download. Source open where it can be.</p>
+
+  <h2>Available now</h2>
+  <a class="card" href="https://github.com/Mamun015/skyble-browser">
+    <strong>Skyble Browser</strong>
+    <span>Lightweight WebView browser with a full Bengali interface, tabs and a bottom-sheet menu.</span>
+  </a>
+  <a class="card" href="https://github.com/Mamun015/skyble-tube">
+    <strong>Skyble Tube</strong>
+    <span>Video player for Android built for slow connections and small data plans.</span>
+  </a>
+
+  <h2>In the works</h2>
+  <div class="card soon"><strong>Skyble Files</strong><span>File manager without the clutter.</span></div>
+  <div class="card soon"><strong>Skyble Notes</strong><span>Plain notes that stay on the phone.</span></div>
+  <div class="card soon"><strong>Skyble Keyboard</strong><span>Bengali first typing.</span></div>
+
+  <h2>About</h2>
+  <p>Skyble is a one-person project. Every app starts from a real annoyance and stays under a few megabytes where possible.</p>
+  <p>Downloads come straight from GitHub releases. No account, no tracker, no store cut.</p>
+
+  <footer>
+    <p>Contact: <a href="mailto:mail.mamun.09@gmail.com">mail.mamun.09@gmail.com</a></p>
+    <p>Code: <a href="https://github.com/Mamun015">github.com/Mamun015</a></p>
+  </footer>
+</div>
+</body>
+</html>
