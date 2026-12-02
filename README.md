@@ -27,7 +27,7 @@ This repository only holds the landing site. Each app keeps its own repository.
 ## Files
 
 - `assets/style.css` — the whole design. One file, no framework, no build step.
-- `assets/logo.svg` — brand mark, from the `brand` repository.
+- `assets/logo.png` — brand mark (the S with the Android robot), 256 px, transparent background.
 - `assets/browser-icon.png`, `assets/tube-icon.png` — app icons.
 - `assets/shots/1-4.png` — Skyble Browser screenshots.
 - `robots.txt`, `sitemap.xml` — update the sitemap when a page is added.
