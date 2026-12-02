@@ -109,10 +109,7 @@ a:hover { color: #a8ccff; }
 
 .hero { padding: 72px 0 40px; }
 
-.hero-grid {
-  display: grid; grid-template-columns: 1.05fr 0.95fr;
-  gap: 56px; align-items: center;
-}
+.hero-grid { max-width: 780px; }
 
 .badge {
   display: inline-flex; align-items: center; gap: 8px;
@@ -160,37 +157,6 @@ h1 .grad {
 }
 .trust li { display: flex; align-items: center; gap: 7px; }
 .trust svg { width: 15px; height: 15px; color: var(--cyan); }
-
-/* phone */
-
-.phone-stage { position: relative; display: flex; justify-content: center; }
-
-.phone {
-  position: relative; width: 268px; border-radius: 34px;
-  background: #05080f; border: 1px solid #2a3a5c;
-  padding: 9px; box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.03) inset;
-}
-.phone::before {
-  content: ""; position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
-  width: 62px; height: 5px; border-radius: 99px; background: #1a2440; z-index: 2;
-}
-.phone img { border-radius: 26px; width: 100%; height: auto; }
-
-.float-card {
-  position: absolute; display: flex; align-items: center; gap: 10px;
-  background: rgba(17, 26, 46, 0.92); border: 1px solid var(--line);
-  border-radius: 12px; padding: 10px 14px; font-size: 13px; color: var(--text);
-  box-shadow: var(--shadow); backdrop-filter: blur(8px);
-}
-.float-card small { display: block; color: var(--muted-2); font-size: 11.5px; }
-.float-card b { font-weight: 650; font-size: 13.5px; }
-.float-1 { top: 58px; left: -26px; }
-.float-2 { bottom: 78px; right: -30px; }
-.float-3 { bottom: 12px; left: -14px; }
-.pill-icon {
-  width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
-  background: rgba(79, 140, 255, 0.16); color: #9cc4ff; font-size: 14px;
-}
 
 /* ---------- sections ---------- */
 
@@ -411,8 +377,6 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
   .nav a.gh { display: none; }
   .site-header .wrap { gap: 8px; min-height: 58px; }
   .foot-grid { gap: 24px; }
-  .float-card { display: none; }
-  .phone { width: 240px; }
   .dl-box { padding: 20px; }
 }
 
