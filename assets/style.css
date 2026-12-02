@@ -407,7 +407,9 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
   .apps, .card-grid { grid-template-columns: 1fr; }
   .hero { padding: 40px 0 20px; }
   section { padding: 40px 0; }
-  .nav a:not(.gh) { display: none; }
+  .nav a { padding: 8px 9px; font-size: 13.5px; }
+  .nav a.gh { display: none; }
+  .site-header .wrap { gap: 8px; min-height: 58px; }
   .foot-grid { gap: 24px; }
   .float-card { display: none; }
   .phone { width: 240px; }
