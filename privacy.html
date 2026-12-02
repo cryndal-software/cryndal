@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Skyble</title>
+<meta name="description" content="What this website and the Skyble apps store, what leaves the phone and when, and what is never collected. No analytics, no advertising SDKs, no accounts.">
+<link rel="canonical" href="https://skyble.pages.dev/privacy.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Skyble">
+<meta property="og:title" content="Privacy — Skyble">
+<meta property="og:description" content="No analytics, no advertising SDKs, no accounts. What is stored and what leaves the phone.">
+<meta property="og:url" content="https://skyble.pages.dev/privacy.html">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="32" height="32">
+      Skyble
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="index.html#why">Why Skyble</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a class="gh" href="https://github.com/skyble-software" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Skyble</a> / Privacy</p>
+      <h1>Privacy</h1>
+      <p>The short version: no analytics, no advertising SDKs, no accounts, and nothing about you is uploaded. This page lists what is stored on the phone, what goes over the network and why.</p>
+      <p class="mono" style="color:#7385a8;font-size:13px;margin-top:14px">Last updated 2 December 2026</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap narrow prose">
+
+      <h2>This website</h2>
+      <p>The site is a set of static files served by Cloudflare Pages. There is no cookie, no analytics script, no font loaded from a third party and no embedded video. Nothing here identifies you to Skyble.</p>
+      <p>Cloudflare, as the host, keeps standard request logs for security and abuse: IP address, requested file, time, user agent. Those logs belong to Cloudflare's service, not to Skyble, and are not used to build profiles.</p>
+
+      <h2>Skyble Browser</h2>
+      <h3>Stored on the phone only</h3>
+      <ul>
+        <li>Browsing history, bookmarks, open tabs, the speed dial and settings</li>
+        <li>Downloaded files, in your Downloads folder</li>
+        <li>Saved passwords, encrypted with AES-256-GCM using a key held in the Android Keystore. The list opens only after the phone lock and asks again after a minute away.</li>
+      </ul>
+      <p>None of this is uploaded. There is no sync server and no backup to Skyble. An encrypted backup exists only if you export one yourself, protected by a passphrase you choose.</p>
+
+      <h3>Network requests the app makes</h3>
+      <ul>
+        <li>The pages you open, through the Android System WebView</li>
+        <li>Search suggestions as you type, to the search engine you picked</li>
+        <li>Page translation to <code>translate.googleapis.com</code>, only when a page is translated. The text of the page leaves the phone at that moment, with no key and no account. Turning auto translate off stops it for ordinary browsing.</li>
+        <li>An update check against GitHub releases when the app opens and once an hour while it stays open. GitHub sees an ordinary HTTPS request, nothing about your browsing.</li>
+      </ul>
+
+      <h3>What the browser blocks</h3>
+      <p>Known ad and tracker hosts, such as doubleclick, adsterra and taboola, are refused before they load. The block list is part of the app and does not phone home.</p>
+
+      <h2>Skyble Tube</h2>
+      <p>The app sends the address you give it to YouTube to resolve the video, and downloads the media from the addresses YouTube returns. Files are saved to the public Downloads folder on the phone. There is no history upload, no account and no analytics. The update check reads the latest release from GitHub, nothing else.</p>
+
+      <h2>What is never collected</h2>
+      <ul>
+        <li>No names, emails or phone numbers, because there is no sign-up</li>
+        <li>No device identifiers, advertising IDs or location</li>
+        <li>No crash reports or usage statistics sent anywhere</li>
+        <li>No selling or sharing of data, because there is no data to sell</li>
+      </ul>
+
+      <h2>Permissions, and why</h2>
+      <p>Storage is used to save downloads. The network permission is the point of a browser. Notifications show download progress and let you cancel a file. Nothing is requested that the visible features do not need, and the app does not ask for contacts, location, camera or microphone.</p>
+
+      <h2>Children</h2>
+      <p>The apps are general-purpose tools and collect nothing from anyone, children included. What a child can reach depends on the pages they open, which is true of any browser.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the date at the top changes with it, and the site's commit history shows exactly what was edited.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about any of this: <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a>.</p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" width="32" height="32">
+          Skyble
+        </a>
+        <p>Small, fast Android apps from Skyble Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Skyble Browser</a>
+        <a href="tube.html">Skyble Tube</a>
+        <a href="https://github.com/skyble-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/skyble-software" rel="noopener">GitHub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a>
+        <a href="https://github.com/skyble-software/skyble-browser/issues" rel="noopener">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Skyble Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

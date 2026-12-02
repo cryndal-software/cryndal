@@ -3,87 +3,328 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skyble — Android apps, free and open</title>
-<meta name="description" content="Skyble builds small, fast Android apps. Free to download, open source where possible.">
+<title>Skyble — small, fast Android apps</title>
+<meta name="description" content="Skyble Software builds small, fast Android apps: a browser with a downloader and video player built in, and a YouTube downloader. Free, no ads, no account, no tracking.">
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <link rel="canonical" href="https://skyble.pages.dev/">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/browser-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skyble">
-<meta property="og:title" content="Skyble — Android apps, free and open">
-<meta property="og:description" content="Small, fast Android apps. Free to download. Source open where it can be.">
+<meta property="og:title" content="Skyble — small, fast Android apps">
+<meta property="og:description" content="A browser with a downloader and video player built in, and a YouTube downloader. Free, no ads, no account.">
 <meta property="og:url" content="https://skyble.pages.dev/">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0b1020">
+<meta property="og:image" content="https://skyble.pages.dev/assets/shots/2.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skyble — small, fast Android apps">
+<meta name="twitter:description" content="Free Android apps that stay small, work offline-first and never ask you to sign in.">
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Skyble Software","url":"https://skyble.pages.dev/","email":"skyblesoftware@gmail.com","sameAs":["https://github.com/skyble-software"]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://skyble.pages.dev/#org",
+      "name": "Skyble Software",
+      "url": "https://skyble.pages.dev/",
+      "logo": "https://skyble.pages.dev/assets/logo.svg",
+      "email": "skyblesoftware@gmail.com",
+      "sameAs": ["https://github.com/skyble-software"]
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://skyble.pages.dev/",
+      "name": "Skyble",
+      "publisher": { "@id": "https://skyble.pages.dev/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Skyble Browser",
+      "operatingSystem": "Android 5.0+",
+      "applicationCategory": "BrowserApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "softwareVersion": "1.3.2",
+      "url": "https://skyble.pages.dev/browser.html",
+      "downloadUrl": "https://github.com/skyble-software/skyble-browser/releases/latest",
+      "license": "https://www.mozilla.org/en-US/MPL/2.0/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Skyble Tube",
+      "operatingSystem": "Android 5.0+",
+      "applicationCategory": "MultimediaApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "softwareVersion": "1.2",
+      "url": "https://skyble.pages.dev/tube.html",
+      "downloadUrl": "https://github.com/skyble-software/skyble-tube/releases/latest"
+    }
+  ]
+}
 </script>
-<style>
-  :root { color-scheme: light dark; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.55;
-    background: #0b1020;
-    color: #e8ecf6;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
-  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-  .logo {
-    width: 46px; height: 46px; border-radius: 13px; flex: 0 0 auto;
-    background: linear-gradient(135deg, #4f8cff, #22d3ee);
-    display: grid; place-items: center;
-    font-weight: 700; font-size: 22px; color: #06101f;
-  }
-  h1 { font-size: 30px; margin: 0; letter-spacing: -0.4px; }
-  .tag { color: #93a3c4; margin: 0 0 32px; font-size: 16px; }
-  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.2px; color: #7f90b3; margin: 36px 0 12px; }
-  .card {
-    display: block; text-decoration: none; color: inherit;
-    background: #141b30; border: 1px solid #24304d; border-radius: 14px;
-    padding: 16px 18px; margin-bottom: 10px;
-  }
-  .card strong { display: block; font-size: 17px; }
-  .card span { color: #93a3c4; font-size: 14px; }
-  .soon { opacity: 0.55; }
-  .soon strong::after { content: " · coming"; font-size: 12px; color: #7f90b3; font-weight: 400; }
-  footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid #24304d; color: #7f90b3; font-size: 13px; }
-  a { color: #6ea8ff; }
-  p { margin: 0 0 12px; }
-</style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="logo">S</div>
-    <h1>Skyble</h1>
-  </header>
-  <p class="tag">Small, fast Android apps. Free to download. Source open where it can be.</p>
+<a class="skip" href="#main">Skip to content</a>
 
-  <h2>Available now</h2>
-  <a class="card" href="https://github.com/skyble-software/skyble-browser">
-    <strong>Skyble Browser</strong>
-    <span>Lightweight WebView browser with a full Bengali interface, tabs and a bottom-sheet menu.</span>
-  </a>
-  <a class="card" href="https://github.com/skyble-software/skyble-tube">
-    <strong>Skyble Tube</strong>
-    <span>Video player for Android built for slow connections and small data plans.</span>
-  </a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="32" height="32">
+      Skyble
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="index.html#why">Why Skyble</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="gh" href="https://github.com/skyble-software" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
 
-  <h2>In the works</h2>
-  <div class="card soon"><strong>Skyble Files</strong><span>File manager without the clutter.</span></div>
-  <div class="card soon"><strong>Skyble Notes</strong><span>Plain notes that stay on the phone.</span></div>
-  <div class="card soon"><strong>Skyble Keyboard</strong><span>Bengali first typing.</span></div>
+<main id="main">
 
-  <h2>About</h2>
-  <p>Skyble Software is a one-person studio. Every app starts from a real annoyance and stays under a few megabytes where possible.</p>
-  <p>Downloads come straight from GitHub releases. No account, no tracker, no store cut.</p>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge"><span class="dot"></span> Free · No ads · No account</p>
+        <h1>Android apps that stay <span class="grad">small and fast</span></h1>
+        <p class="lede">Skyble Software builds a handful of tools for Android phones that are used every day: a browser with a downloader and a video player inside it, and a YouTube downloader that saves straight to your Downloads folder.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="browser.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+            Get Skyble Browser
+          </a>
+          <a class="btn btn-ghost" href="#apps">See all apps</a>
+        </div>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 2.9 MB APK</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Android 5.0 and up</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> No sign-up</li>
+        </ul>
+      </div>
 
-  <footer>
-    <p>Skyble Software · <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a></p>
-    <p>Code: <a href="https://github.com/skyble-software">github.com/skyble-software</a></p>
-  </footer>
-</div>
+      <div class="phone-stage">
+        <div class="phone">
+          <img src="assets/shots/2.png" width="900" height="1954" alt="Skyble Browser tab grid with page previews">
+        </div>
+        <div class="float-card float-1">
+          <span class="pill-icon" aria-hidden="true">↓</span>
+          <span><b>1080p saved</b><small>MP4, straight to Downloads</small></span>
+        </div>
+        <div class="float-card float-2">
+          <span class="pill-icon" aria-hidden="true">◍</span>
+          <span><b>No trackers</b><small>Nothing leaves the phone</small></span>
+        </div>
+        <div class="float-card float-3">
+          <span class="pill-icon" aria-hidden="true">অ</span>
+          <span><b>বাংলা interface</b><small>Switchable in Settings</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Apps</p>
+        <h2>Two apps today, built to be kept</h2>
+        <p>Each one does a narrow job properly, installs from a single APK, and keeps working on old phones.</p>
+      </div>
+
+      <div class="apps">
+        <article class="app-card">
+          <div class="app-top">
+            <img src="assets/browser-icon.png" width="54" height="54" alt="">
+            <div>
+              <h3>Skyble Browser</h3>
+              <span class="sub">Version 1.3.2 · 2.9 MB</span>
+            </div>
+          </div>
+          <p>A full browser with the awkward parts handled: downloads that resume, videos that play inside the app, pages that translate themselves, and tabs you can actually see.</p>
+          <ul class="feat-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> YouTube video up to 1080p as a normal MP4 file</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Built-in player with gestures and speed control</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 50 tabs, square previews, session restored</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> English and Bengali interface</li>
+          </ul>
+          <div class="app-foot">
+            <a class="btn btn-primary btn-sm" href="browser.html">Details</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/skyble-software/skyble-browser/releases/latest" rel="noopener">Download APK</a>
+            <span class="app-meta">MPL-2.0</span>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="assets/tube-icon.png" width="54" height="54" alt="">
+            <div>
+              <h3>Skyble Tube</h3>
+              <span class="sub">Version 1.2 · 2.3 MB</span>
+            </div>
+          </div>
+          <p>A standalone downloader for YouTube links. Share a video from any app or paste a link, and it lands in your Downloads folder as one MP4.</p>
+          <ul class="feat-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Its own icon and window, not a hidden plugin</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Picture and sound joined into one MP4 on the phone</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Download, Pending and Done lists with progress</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Share sheet support and update check</li>
+          </ul>
+          <div class="app-foot">
+            <a class="btn btn-primary btn-sm" href="tube.html">Details</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/skyble-software/skyble-tube/releases/latest" rel="noopener">Download APK</a>
+            <span class="app-meta">Free</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="note" style="margin-top:18px">
+        <strong>In the works:</strong> Skyble Files (a file manager without clutter), Skyble Notes (plain notes that stay on the phone) and Skyble Keyboard (Bengali first). No dates promised.
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How it is built</p>
+        <h2>Small on purpose</h2>
+        <p>No engine shipped twice, no analytics SDK, no store cut. The choices are boring and that is the point.</p>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5"/></svg></span>
+          <h3>Nothing bloated</h3>
+          <p>The browser uses the Android System WebView already on your phone, so engine fixes arrive with system updates instead of a 100 MB download.</p>
+        </div>
+        <div class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l4 2"/></svg></span>
+          <h3>Works on old phones</h3>
+          <p>Android 5.0 and newer, a few megabytes installed, and the downloader keeps going on a slow connection.</p>
+        </div>
+        <div class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>No tracking</h3>
+          <p>No analytics, no telemetry, no advertising SDK. The apps make network calls for the page or video you asked for and nothing else.</p>
+        </div>
+        <div class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6"/></svg></span>
+          <h3>Source you can read</h3>
+          <p>The browser is MPL-2.0. Plain Java, plain SDK tools, a build script you can run without Android Studio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>2</b><span>apps released</span></div>
+        <div class="stat"><b>2.9 MB</b><span>browser APK</span></div>
+        <div class="stat"><b>0</b><span>trackers or accounts</span></div>
+        <div class="stat"><b>1</b><span>person, no company behind it</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>Three taps, no store</h2>
+        <p>Downloads come straight from GitHub releases. Your phone will ask once before installing a file from outside the Play Store.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Download the APK</h3>
+          <p>Pick the app, open its latest release, tap the <code>.apk</code> file. About 3 MB.</p>
+        </div>
+        <div class="step">
+          <h3>Allow this source</h3>
+          <p>Android shows a warning for any app not from Play Store. Allow it for your browser or file manager.</p>
+        </div>
+        <div class="step">
+          <h3>Install and open</h3>
+          <p>Updates install over the old version. Settings, tabs and downloads stay where they are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you install</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is it really free?</summary>
+          <p>Yes. Every app is free to download and use, with no ads, no subscription and no account. There is nothing to unlock.</p>
+        </details>
+        <details>
+          <summary>Why is the APK not on the Play Store?</summary>
+          <p>The apps are published as GitHub releases. A store listing would add a review process, a developer account fee and a middleman between the build and your phone. This way the file you install is the file that was built.</p>
+        </details>
+        <details>
+          <summary>Does the browser collect anything?</summary>
+          <p>No analytics and no telemetry. Browsing history, bookmarks, tabs and saved passwords stay on the phone. Passwords are encrypted with a key held in the Android Keystore. Page translation sends the page text to Google Translate, and only when a page is translated.</p>
+        </details>
+        <details>
+          <summary>Will it work on my phone?</summary>
+          <p>Android 5.0 or newer, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones.</p>
+        </details>
+        <details>
+          <summary>Can I build it myself?</summary>
+          <p>Yes. Each repository has a <code>build.sh</code> that needs only JDK 17, the Android SDK build tools and the two jars kept in the repo. No Gradle, no Android Studio.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" width="32" height="32">
+          Skyble
+        </a>
+        <p>Small, fast Android apps from Skyble Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Skyble Browser</a>
+        <a href="tube.html">Skyble Tube</a>
+        <a href="https://github.com/skyble-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/skyble-software" rel="noopener">GitHub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a>
+        <a href="https://github.com/skyble-software/skyble-browser/issues" rel="noopener">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Skyble Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

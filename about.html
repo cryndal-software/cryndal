@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Skyble Software</title>
+<meta name="description" content="Skyble Software is a one-person studio making small Android apps: how the apps are built, what the rules are, and how to get in touch.">
+<link rel="canonical" href="https://skyble.pages.dev/about.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Skyble">
+<meta property="og:title" content="About Skyble Software">
+<meta property="og:description" content="A one-person studio making small Android apps. No ads, no tracking, no accounts.">
+<meta property="og:url" content="https://skyble.pages.dev/about.html">
+<meta name="twitter:card" content="summary">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "url": "https://skyble.pages.dev/about.html",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Skyble Software",
+    "url": "https://skyble.pages.dev/",
+    "email": "skyblesoftware@gmail.com",
+    "sameAs": ["https://github.com/skyble-software"]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="32" height="32">
+      Skyble
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="index.html#why">Why Skyble</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="gh" href="https://github.com/skyble-software" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Skyble</a> / About</p>
+      <h1>One person, a few small apps</h1>
+      <p>Skyble Software is the name on the apps. There is no team, no office and no investor. Each app starts from something that annoyed me on my own phone and ends when the annoyance is gone.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap narrow prose">
+      <h2>Why these apps exist</h2>
+      <p>Most Android browsers are heavy, ask for an account, and still cannot save a video properly. Most downloaders are packed with ads or wrapped in a store listing that wants a cut. I wanted a browser that opens fast on a cheap phone, keeps the download alive when the signal drops, and plays the file it just saved. That became Skyble Browser.</p>
+      <p>Skyble Tube came from the same place: sometimes all you need is a link, a progress bar and a file in Downloads, without a second app watching everything you do.</p>
+
+      <h2>What the apps will not do</h2>
+      <ul>
+        <li><strong>No ads.</strong> Nothing in the interface is for sale, and no screen exists to sell.</li>
+        <li><strong>No accounts.</strong> There is nothing to sign in to. Nothing syncs to a server.</li>
+        <li><strong>No analytics.</strong> No crash reporter phoning home, no usage counters, no advertising SDK.</li>
+        <li><strong>No dark patterns.</strong> No fake urgency, no nag screens, no "rate us" wall before the app opens.</li>
+      </ul>
+
+      <h2>How they are built</h2>
+      <p>Plain Java, the Android SDK build tools, and a <code>build.sh</code> that runs from a terminal. No Gradle, no Android Studio project, no dependency that pulls in fifty more. That is partly taste and partly necessity: the apps are written on a phone, and a toolchain that needs a desktop would have stopped the work on day one.</p>
+      <p>Pages in the browser are drawn by the Android System WebView that is already on the phone. Shipping a second Chromium would add a hundred megabytes and a second set of security updates to keep track of. Using the system one means the app stays around three megabytes and inherits engine fixes with system updates.</p>
+
+      <h2>Free, and open where it can be</h2>
+      <p>Every app is free with no paid tier. Source is published where it does not put the work at risk: Skyble Browser is MPL-2.0, Skyble Tube is GPL-3.0. Releases are plain APKs on GitHub, so the file you install is the file that was built, with no store review or repackaging in between.</p>
+
+      <h2>Contact</h2>
+      <p>Bug reports and feature requests are best on the issue tracker of the app's repository. For anything else, write to <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a>. Bengali or English, both are fine.</p>
+
+      <div class="note" style="margin-top:26px">
+        <strong>Brand:</strong> the mark is a single "S" in a blue to cyan gradient on ink. Each app keeps the same shape with its own accent colour, so the family stays recognisable on a home screen full of icons.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" width="32" height="32">
+          Skyble
+        </a>
+        <p>Small, fast Android apps from Skyble Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Skyble Browser</a>
+        <a href="tube.html">Skyble Tube</a>
+        <a href="https://github.com/skyble-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/skyble-software" rel="noopener">GitHub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:skyblesoftware@gmail.com">skyblesoftware@gmail.com</a>
+        <a href="https://github.com/skyble-software/skyble-browser/issues" rel="noopener">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Skyble Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
