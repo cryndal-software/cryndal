@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skyble.pages.dev/sitemap.xml
+Sitemap: https://cryndal.pages.dev/sitemap.xml

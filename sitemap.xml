@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://skyble.pages.dev/</loc>
+    <loc>https://cryndal.pages.dev/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://skyble.pages.dev/browser</loc>
+    <loc>https://cryndal.pages.dev/browser</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://skyble.pages.dev/tube</loc>
+    <loc>https://cryndal.pages.dev/tube</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://skyble.pages.dev/about</loc>
+    <loc>https://cryndal.pages.dev/about</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://skyble.pages.dev/privacy</loc>
+    <loc>https://cryndal.pages.dev/privacy</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
