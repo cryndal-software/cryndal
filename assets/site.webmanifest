@@ -1,7 +1,7 @@
 {
-  "name": "Skyble",
-  "short_name": "Skyble",
-  "description": "Small, fast Android apps from Skyble Software.",
+  "name": "Cryndal",
+  "short_name": "Cryndal",
+  "description": "Small, fast Android apps from Cryndal Software.",
   "start_url": "../",
   "scope": "../",
   "display": "standalone",
