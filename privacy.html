@@ -52,7 +52,7 @@
       <p class="crumbs"><a href="index.html">Cryndal</a> / Privacy</p>
       <h1>Privacy</h1>
       <p>The short version: no analytics, no advertising SDKs, no accounts, and nothing about you is uploaded. This page lists what is stored on the phone, what goes over the network and why.</p>
-      <p class="mono" style="color:#7385a8;font-size:13px;margin-top:14px">Last updated 2 December 2026</p>
+      <p class="mono" style="color:#7385a8;font-size:13px;margin-top:14px">Last updated 5 December 2026</p>
     </div>
   </div>
 
@@ -86,6 +86,14 @@
       <h2>Cryndal Tube</h2>
       <p>The app sends the address you give it to YouTube to resolve the video, and downloads the media from the addresses YouTube returns. Files are saved to the public Downloads folder on the phone. There is no history upload, no account and no analytics. The update check reads the latest release from GitHub, nothing else.</p>
 
+      <h2>Cryndal Files</h2>
+      <p>The app is a file manager first: it lists and changes files only on the phone. There is no index of your files anywhere else, no cloud and no backup service.</p>
+      <ul>
+        <li><strong>File transfer</strong> uses your own network. Wi-Fi Direct connects the two phones directly; the same-Wi-Fi mode listens on a local port and answers discovery on that network; browser mode starts a small HTTP server on the sending phone. Nothing passes through Cryndal and nothing is uploaded.</li>
+        <li><strong>The update check</strong> asks GitHub for the latest release when the app opens. GitHub sees an ordinary HTTPS request, not your files.</li>
+        <li><strong>Nothing else is sent.</strong> No analytics, no crash reporter, no advertising ID, no account.</li>
+      </ul>
+
       <h2>What is never collected</h2>
       <ul>
         <li>No names, emails or phone numbers, because there is no sign-up</li>
@@ -95,7 +103,7 @@
       </ul>
 
       <h2>Permissions, and why</h2>
-      <p>Storage is used to save downloads. The network permission is the point of a browser. Notifications show download progress and let you cancel a file. Nothing is requested that the visible features do not need, and the app does not ask for contacts, location, camera or microphone.</p>
+      <p>Storage is used to save downloads and, in Cryndal Files, to read and change files you point it at; Android 11 and newer ask for "All files access" for that. The network permission is the point of a browser and of file transfer. Notifications show download progress and let you cancel a file. Location is not used to track you; older Android versions require it to scan for nearby Wi-Fi Direct devices. Nothing is requested that the visible features do not need, and no app asks for contacts, camera or microphone.</p>
 
       <h2>Children</h2>
       <p>The apps are general-purpose tools and collect nothing from anyone, children included. What a child can reach depends on the pages they open, which is true of any browser.</p>
@@ -125,6 +133,7 @@
         <h4>Apps</h4>
         <a href="browser.html">Cryndal Browser</a>
         <a href="tube.html">Cryndal Tube</a>
+        <a href="files.html">Cryndal Files</a>
         <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
       </div>
       <div class="foot-col">

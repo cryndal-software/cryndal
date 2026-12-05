@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryndal — small, fast Android apps</title>
-<meta name="description" content="Cryndal Software builds small, fast Android apps: a browser with a downloader and video player built in, and a YouTube downloader. Free, no ads, no account, no tracking.">
+<meta name="description" content="Cryndal Software builds small, fast Android apps: a browser with a downloader and video player built in, a YouTube downloader, and a file manager that sends files between phones without a router. Free, no ads, no account, no tracking.">
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
 <link rel="canonical" href="https://cryndal.pages.dev/">
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal — small, fast Android apps">
-<meta property="og:description" content="A browser with a downloader and video player built in, and a YouTube downloader. Free, no ads, no account.">
+<meta property="og:description" content="A browser with a downloader and video player built in, a YouTube downloader, and a file manager with offline transfer. Free, no ads, no account.">
 <meta property="og:url" content="https://cryndal.pages.dev/">
 <meta property="og:image" content="https://cryndal.pages.dev/assets/shots/2.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,6 +65,17 @@
       "softwareVersion": "1.3",
       "url": "https://cryndal.pages.dev/tube",
       "downloadUrl": "https://github.com/cryndal-software/skyble-tube/releases/latest"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Cryndal Files",
+      "operatingSystem": "Android 5.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "softwareVersion": "1.1",
+      "url": "https://cryndal.pages.dev/files",
+      "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/latest",
+      "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     }
   ]
 }
@@ -99,7 +110,7 @@
       <div>
         <p class="badge"><span class="dot"></span> Free · No ads · No account</p>
         <h1>Android apps that stay <span class="grad">small and fast</span></h1>
-        <p class="lede">Cryndal Software builds a handful of tools for Android phones that are used every day: a browser with a downloader and a video player inside it, and a YouTube downloader that saves straight to your Downloads folder.</p>
+        <p class="lede">Cryndal Software builds a handful of tools for Android phones that are used every day: a browser with a downloader and a video player inside it, a YouTube downloader that saves straight to your Downloads folder, and a file manager that moves files between phones without a router.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="browser.html">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -120,7 +131,7 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Apps</p>
-        <h2>Two apps today, built to be kept</h2>
+        <h2>Three apps today, built to be kept</h2>
         <p>Each one does a narrow job properly, installs from a single APK, and keeps working on old phones.</p>
       </div>
 
@@ -168,10 +179,32 @@
             <span class="app-meta">Free</span>
           </div>
         </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="assets/files-icon.png" width="54" height="54" alt="" style="border-radius:14px">
+            <div>
+              <h3>Cryndal Files</h3>
+              <span class="sub">Version 1.1 · under 1 MB</span>
+            </div>
+          </div>
+          <p>A file manager with the everyday jobs covered, plus offline transfer: send a folder to another phone over Wi-Fi Direct, the local network, or a link you open in a PC browser.</p>
+          <ul class="feat-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Internal storage, SD card, zip, search and previews</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Wi-Fi Direct: no router, no internet, no cable</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Live progress on both phones, nothing overwritten</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Light and dark themes, no ads, no account</li>
+          </ul>
+          <div class="app-foot">
+            <a class="btn btn-primary btn-sm" href="files.html">Details</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/cryndal-files/releases/latest" rel="noopener">Download APK</a>
+            <span class="app-meta">MPL-2.0</span>
+          </div>
+        </article>
       </div>
 
       <div class="note" style="margin-top:18px">
-        <strong>In the works:</strong> Cryndal Files (a file manager without clutter), Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
+        <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
       </div>
     </div>
   </section>
@@ -291,6 +324,7 @@
         <h4>Apps</h4>
         <a href="browser.html">Cryndal Browser</a>
         <a href="tube.html">Cryndal Tube</a>
+        <a href="files.html">Cryndal Files</a>
         <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
       </div>
       <div class="foot-col">
