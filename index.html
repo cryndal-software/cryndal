@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryndal — small, fast Android apps</title>
-<meta name="description" content="Cryndal Software builds small, fast Android apps: a browser with a downloader and video player built in, a YouTube downloader, and a file manager that sends files between phones without a router. Free, no ads, no account, no tracking.">
+<meta name="description" content="Cryndal Software builds small, fast Android apps: a browser with a downloader and video player built in, a YouTube downloader, a file manager that sends files between phones without a router, and a PDF app. Free, no ads, no account, no tracking.">
+<meta name="author" content="Cryndal Software">
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
 <link rel="canonical" href="https://cryndal.pages.dev/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -19,9 +20,10 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal — small, fast Android apps">
-<meta property="og:description" content="A browser with a downloader and video player built in, a YouTube downloader, and a file manager with offline transfer. Free, no ads, no account.">
+<meta property="og:description" content="A browser with a downloader and video player built in, a YouTube downloader, a file manager with offline transfer, and a PDF app. Free, no ads, no account.">
 <meta property="og:url" content="https://cryndal.pages.dev/">
 <meta property="og:image" content="https://cryndal.pages.dev/assets/shots/2.png">
+<meta property="og:image:alt" content="Cryndal Browser tab grid on a phone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cryndal — small, fast Android apps">
 <meta name="twitter:description" content="Free Android apps that stay small, work offline-first and never ask you to sign in.">
@@ -35,23 +37,32 @@
       "@id": "https://cryndal.pages.dev/#org",
       "name": "Cryndal Software",
       "url": "https://cryndal.pages.dev/",
-      "logo": "https://cryndal.pages.dev/assets/logo.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryndal.pages.dev/assets/logo.png",
+        "width": 512,
+        "height": 512
+      },
       "email": "contact.cryndal@gmail.com",
+      "foundingDate": "2026",
       "sameAs": ["https://github.com/cryndal-software", "https://github.com/Mamun015"]
     },
     {
       "@type": "WebSite",
+      "@id": "https://cryndal.pages.dev/#site",
       "url": "https://cryndal.pages.dev/",
       "name": "Cryndal",
-      "publisher": { "@id": "https://cryndal.pages.dev/#org" }
+      "publisher": { "@id": "https://cryndal.pages.dev/#org" },
+      "inLanguage": "en"
     },
     {
       "@type": "SoftwareApplication",
       "name": "Cryndal Browser",
-      "operatingSystem": "Android 7.0+",
+      "operatingSystem": "Android 5.0+",
       "applicationCategory": "BrowserApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "softwareVersion": "1.3.2",
+      "softwareVersion": "2.0.0",
+      "fileSize": "3.2MB",
       "url": "https://cryndal.pages.dev/browser",
       "downloadUrl": "https://github.com/cryndal-software/skyble-browser/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
@@ -59,12 +70,14 @@
     {
       "@type": "SoftwareApplication",
       "name": "Cryndal Tube",
-      "operatingSystem": "Android 7.0+",
+      "operatingSystem": "Android 5.0+",
       "applicationCategory": "MultimediaApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.3",
+      "fileSize": "2.2MB",
       "url": "https://cryndal.pages.dev/tube",
-      "downloadUrl": "https://github.com/cryndal-software/skyble-tube/releases/latest"
+      "downloadUrl": "https://github.com/cryndal-software/skyble-tube/releases/latest",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
     {
       "@type": "SoftwareApplication",
@@ -73,6 +86,7 @@
       "applicationCategory": "UtilitiesApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.1",
+      "fileSize": "1.7MB",
       "url": "https://cryndal.pages.dev/files",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
@@ -80,13 +94,52 @@
     {
       "@type": "SoftwareApplication",
       "name": "Cryndal PDF",
-      "operatingSystem": "Android 7.0+",
+      "operatingSystem": "Android 5.0+",
       "applicationCategory": "ProductivityApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.1",
+      "fileSize": "2.5MB",
       "url": "https://cryndal.pages.dev/pdf",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/tag/v1.1",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it really free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every app is free to download and use, with no ads, no subscription and no account. There is nothing to unlock." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the APK not on the Play Store?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The apps are published as GitHub releases. A store listing would add a review process, a developer account fee and a middleman between the build and your phone. This way the file you install is the file that was built." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the browser collect anything?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No analytics and no telemetry. Browsing history, bookmarks, tabs and saved passwords stay on the phone. Passwords are encrypted with a key held in the Android Keystore. Page translation sends the page text to Google Translate, and only when a page is translated." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it work on my phone?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Android 5.0 or newer, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the latest version?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Browser 2.0.0 (4 December 2026), Cryndal Tube 1.3, Cryndal Files 1.1 and Cryndal PDF 1.1. Each app page links to its latest release on GitHub." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I build it myself?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each repository has a build.sh that needs only JDK 17, the Android SDK build tools and the two jars kept in the repo. No Gradle, no Android Studio." }
     }
   ]
 }
@@ -121,7 +174,7 @@
       <div>
         <p class="badge"><span class="dot"></span> Free · No ads · No account</p>
         <h1>Android apps that stay <span class="grad">small and fast</span></h1>
-        <p class="lede">Cryndal Software builds a handful of tools for Android phones that are used every day: a browser with a downloader and a video player inside it, a YouTube downloader that saves straight to your Downloads folder, a file manager that moves files between phones without a router, and a PDF app that scans, reads, writes and signs documents offline.</p>
+        <p class="lede">Cryndal Software builds a handful of tools for Android phones that are used every day: a browser with a downloader and a video player inside it, a YouTube downloader, a file manager that moves files between phones without a router, and a PDF app that scans, reads, writes and signs documents offline.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="browser.html">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -130,10 +183,17 @@
           <a class="btn btn-ghost" href="#apps">See all apps</a>
         </div>
         <ul class="trust">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 2.9 MB APK</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 3.2 MB browser APK</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Android 5.0 and up</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> No sign-up</li>
         </ul>
+      </div>
+      <div class="phone-stage">
+        <div class="phone">
+          <img src="assets/shots/1.png" width="300" height="650" alt="Cryndal Browser start page with speed dial">
+        </div>
+        <span class="float-badge badge-1"><img src="assets/browser-icon.png" width="22" height="22" alt=""> Browser 2.0.0</span>
+        <span class="float-badge badge-2"><img src="assets/files-icon.png" width="22" height="22" alt=""> Files 1.1</span>
       </div>
     </div>
   </section>
@@ -152,14 +212,15 @@
             <img src="assets/browser-icon.png" width="54" height="54" alt="">
             <div>
               <h3>Cryndal Browser</h3>
-              <span class="sub">Version 1.3.2 · 2.9 MB</span>
+              <span class="sub">Version 2.0.0 · 3.2 MB</span>
             </div>
           </div>
           <p>A full browser with the awkward parts handled: downloads that resume, videos that play inside the app, pages that translate themselves, and tabs you can actually see.</p>
           <ul class="feat-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> YouTube video up to 1080p as a normal MP4 file</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Built-in player with gestures and speed control</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 50 tabs, square previews, session restored</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> YouTube video up to 1080p as MP4</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Built-in player with gestures and speed</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Unlimited tabs, previews, Close all</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Full backup and restore, encrypted</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> English and Bengali interface</li>
           </ul>
           <div class="app-foot">
@@ -174,20 +235,20 @@
             <img src="assets/tube-icon.png" width="54" height="54" alt="">
             <div>
               <h3>Cryndal Tube</h3>
-              <span class="sub">Version 1.3 · 2.3 MB</span>
+              <span class="sub">Version 1.3 · 2.2 MB</span>
             </div>
           </div>
           <p>A standalone downloader for YouTube links. Share a video from any app or paste a link, and it lands in your Downloads folder as one MP4.</p>
           <ul class="feat-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Its own icon and window, not a hidden plugin</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Picture and sound joined into one MP4 on the phone</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Download, Pending and Done lists with progress</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Its own icon and window, not a plugin</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Picture and sound joined into one MP4</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Download, Pending and Done lists</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Share sheet support and update check</li>
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="tube.html">Details</a>
             <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/skyble-tube/releases/latest" rel="noopener">Download APK</a>
-            <span class="app-meta">Free</span>
+            <span class="app-meta">GPL-3.0</span>
           </div>
         </article>
 
@@ -201,10 +262,10 @@
           </div>
           <p>A file manager with the everyday jobs covered, plus offline transfer: send a folder to another phone over Wi-Fi Direct, the local network, or a link you open in a PC browser.</p>
           <ul class="feat-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Internal storage, SD card, zip, search and previews</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Wi-Fi Direct: no router, no internet, no cable</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Live progress on both phones, nothing overwritten</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Light and dark themes, no ads, no account</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Internal storage, SD card, zip, search</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Wi-Fi Direct: no router, no internet</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Live progress, nothing overwritten</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Light and dark themes, no ads</li>
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="files.html">Details</a>
@@ -222,10 +283,10 @@
           </div>
           <p>A PDF app for your phone: scan paper with the camera, read any PDF smoothly, write new documents, annotate and sign files, all offline.</p>
           <ul class="feat-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Scan paper to crisp PDF with the camera</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Scan paper to crisp PDF</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Read, annotate and sign any PDF</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Write brand new PDF documents</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Works offline, no cloud upload, update check</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Works offline, no cloud upload</li>
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="pdf.html">Details</a>
@@ -235,7 +296,7 @@
         </article>
       </div>
       <div class="note" style="margin-top:18px">
-        <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
+        <strong>Latest release:</strong> Cryndal Browser 2.0.0 (4 December 2026) adds full backup and restore, unlimited tabs and a new icon. <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
       </div>
     </div>
   </section>
@@ -277,7 +338,7 @@
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>4</b><span>apps released</span></div>
-        <div class="stat"><b>2.9 MB</b><span>browser APK</span></div>
+        <div class="stat"><b>3.2 MB</b><span>browser APK</span></div>
         <div class="stat"><b>0</b><span>trackers or accounts</span></div>
         <div class="stat"><b>1</b><span>person, no company behind it</span></div>
       </div>
@@ -330,6 +391,10 @@
         <details>
           <summary>Will it work on my phone?</summary>
           <p>Android 5.0 or newer, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones.</p>
+        </details>
+        <details>
+          <summary>What is the latest version?</summary>
+          <p>Cryndal Browser 2.0.0 (4 December 2026), Cryndal Tube 1.3, Cryndal Files 1.1 and Cryndal PDF 1.1. Each app page links to its latest release on GitHub.</p>
         </details>
         <details>
           <summary>Can I build it myself?</summary>

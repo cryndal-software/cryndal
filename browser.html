@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cryndal Browser — a light Android browser with a downloader and player</title>
-<meta name="description" content="Cryndal Browser is a 2.9 MB Android browser with a downloader that resumes, a video player, page translation, 50 tabs with previews, saved passwords and a Bengali interface. Free, no ads, no tracking.">
+<title>Cryndal Browser — a small Android browser with a downloader and player</title>
+<meta name="description" content="Cryndal Browser is a 3.2 MB Android browser with a downloader that resumes, a built-in video player, page translation, unlimited tabs with previews, full backup and restore, saved passwords and a Bengali interface. Free, no ads, no tracking.">
+<meta name="author" content="Cryndal Software">
 <link rel="canonical" href="https://cryndal.pages.dev/browser">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b1020">
@@ -18,11 +19,14 @@
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
-<meta property="og:title" content="Cryndal Browser — light Android browser with a downloader and player">
-<meta property="og:description" content="2.9 MB. Downloads that resume, 1080p YouTube to MP4, a built-in player, translation, 50 tabs, encrypted passwords.">
+<meta property="og:title" content="Cryndal Browser — small Android browser with a downloader and player">
+<meta property="og:description" content="3.2 MB. Downloads that resume, 1080p YouTube to MP4, a built-in player, translation, unlimited tabs, full backup, encrypted passwords.">
 <meta property="og:url" content="https://cryndal.pages.dev/browser">
 <meta property="og:image" content="https://cryndal.pages.dev/assets/shots/1.png">
+<meta property="og:image:alt" content="Cryndal Browser start page on a phone">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cryndal Browser — small Android browser with a downloader and player">
+<meta name="twitter:description" content="3.2 MB, free, no ads. Downloads that resume, 1080p YouTube to MP4, unlimited tabs, full backup and restore.">
 
 <script type="application/ld+json">
 {
@@ -31,14 +35,25 @@
   "name": "Cryndal Browser",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Android 5.0+",
-  "softwareVersion": "1.3.2",
-  "fileSize": "2.9MB",
+  "softwareVersion": "2.0.0",
+  "fileSize": "3.2MB",
   "url": "https://cryndal.pages.dev/browser",
   "downloadUrl": "https://github.com/cryndal-software/skyble-browser/releases/latest",
   "codeRepository": "https://github.com/cryndal-software/skyble-browser",
   "license": "https://www.mozilla.org/en-US/MPL/2.0/",
   "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.pages.dev/" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.pages.dev/" },
+    { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://cryndal.pages.dev/#apps" },
+    { "@type": "ListItem", "position": 3, "name": "Cryndal Browser", "item": "https://cryndal.pages.dev/browser" }
+  ]
 }
 </script>
 </head>
@@ -70,7 +85,7 @@
     <div class="wrap">
       <p class="crumbs"><a href="index.html">Cryndal</a> / Cryndal Browser</p>
       <h1>Cryndal Browser</h1>
-      <p>A 2.9 MB browser for Android with the downloader and the video player already inside it. Pages render with the WebView your phone already keeps up to date, so the app stays small and the engine stays current.</p>
+      <p>A 3.2 MB browser for Android with the downloader and the video player already inside it. Pages render with the WebView your phone already keeps up to date, so the app stays small and the engine stays current.</p>
     </div>
   </div>
 
@@ -79,9 +94,9 @@
       <div class="dl-box">
         <img src="assets/browser-icon.png" width="64" height="64" alt="" style="border-radius:16px">
         <div class="dl-text">
-          <h3>Version 1.3.2</h3>
-          <p>Android 5.0 and newer · 2.9 MB · released 1 December 2026 · MPL-2.0</p>
-          <p class="mono">CryndalBrowser-1.3.2.apk</p>
+          <h3>Version 2.0.0</h3>
+          <p>Android 5.0 and newer · 3.2 MB · released 4 December 2026 · MPL-2.0</p>
+          <p class="mono">CryndalBrowser-2.0.0.apk</p>
         </div>
         <a class="btn btn-primary" href="https://github.com/cryndal-software/skyble-browser/releases/latest" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -141,7 +156,7 @@
         <div class="card">
           <h3>Tabs you can see</h3>
           <ul>
-            <li>Up to 50 tabs with a session that returns after a restart</li>
+            <li>No tab limit, and a Close all button in the tab switcher header</li>
             <li>Square cards with a picture of each page</li>
             <li>Speed dial with the sites people actually open, drag to reorder</li>
             <li>Live search suggestions plus your own history and bookmarks</li>
@@ -200,6 +215,15 @@
             <li>Updates install over the old build, nothing is lost</li>
           </ul>
         </div>
+        <div class="card">
+          <h3>Backup and restore</h3>
+          <ul>
+            <li>One tap saves settings, bookmarks, history, favourite sites, your profile name and avatar, and the password vault</li>
+            <li>Written to a single file encrypted with a passphrase you choose</li>
+            <li>Restoring brings everything back and restarts the app</li>
+            <li>The file stays on your phone; nothing is uploaded</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -213,7 +237,7 @@
       <div class="steps">
         <div class="step">
           <h3>Get the file</h3>
-          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalBrowser-1.3.2.apk</code>.</p>
+          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalBrowser-2.0.0.apk</code>.</p>
         </div>
         <div class="step">
           <h3>Allow the source</h3>
