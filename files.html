@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cryndal Files (beta) — a simple Android file manager with offline transfer</title>
-<meta name="description" content="Cryndal Files is a small Android file manager in beta: browse internal storage and SD card, copy, zip, preview, and send files to another phone over Wi-Fi Direct, Wi-Fi or a browser link. Free, no ads, MPL-2.0.">
+<title>Cryndal Files — a simple Android file manager with offline transfer</title>
+<meta name="description" content="Cryndal Files is a small Android file manager: browse internal storage and SD card, copy, zip, preview, and send files to another phone over Wi-Fi Direct, Wi-Fi or a browser link. Free, no ads, MPL-2.0.">
 <link rel="canonical" href="https://cryndal.pages.dev/files">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b1020">
@@ -18,7 +18,7 @@
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
-<meta property="og:title" content="Cryndal Files (beta) — file manager with offline transfer">
+<meta property="og:title" content="Cryndal Files — file manager with offline transfer">
 <meta property="og:description" content="Browse, move, zip and preview files. Send them to another phone over Wi-Fi Direct, Wi-Fi or a PC browser. Under 1 MB, no ads, no tracking.">
 <meta property="og:url" content="https://cryndal.pages.dev/files">
 <meta property="og:image" content="https://cryndal.pages.dev/assets/shots/files-1.png">
@@ -30,11 +30,11 @@
   "@type": "SoftwareApplication",
   "name": "Cryndal Files",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Android 5.0+",
+  "operatingSystem": "Android 7.0+",
   "softwareVersion": "1.1",
-  "fileSize": "0.8MB",
+  "fileSize": "1.7MB",
   "url": "https://cryndal.pages.dev/files",
-  "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/tag/v1.1-beta",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/latest",
   "codeRepository": "https://github.com/cryndal-software/cryndal-files",
   "license": "https://www.mozilla.org/en-US/MPL/2.0/",
   "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.pages.dev/" },
@@ -79,18 +79,18 @@
       <div class="dl-box">
         <img src="assets/files-icon.png" width="64" height="64" alt="" style="border-radius:16px">
         <div class="dl-text">
-          <h3>Version 1.1 beta</h3>
-          <p>Android 5.0 and newer · under 1 MB · MPL-2.0</p>
-          <p class="mono">CryndalFiles-1.1-beta.apk</p>
+          <h3>Version 1.1</h3>
+          <p>Android 7.0 and newer · 1.7 MB · MPL-2.0</p>
+          <p class="mono">CryndalFiles-1.1.apk</p>
         </div>
-        <a class="btn btn-primary" href="https://github.com/cryndal-software/cryndal-files/releases/tag/v1.1-beta" rel="noopener">
+        <a class="btn btn-primary" href="https://github.com/cryndal-software/cryndal-files/releases/latest" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
           Download APK
         </a>
       </div>
 
       <div class="note" style="margin-top:18px">
-        <strong>This is a beta.</strong> Browsing, copying, archives, previews and the interface work. File transfer over Wi-Fi Direct and the local network is still being tested on different phones, and the update check has not seen a second release yet. If something fails, the release page lists what is known.
+        <strong>Version 1.1</strong> is the first release of the Kotlin and Compose rebuild: 1.7 MB, signed with the Cryndal release key, and it installs over an older <code>com.cryndal.files</code> build. The release page has the full notes and the SHA-256.
       </div>
     </div>
   </section>
@@ -211,7 +211,7 @@
       <div class="steps">
         <div class="step">
           <h3>Get the file</h3>
-          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalFiles-1.1-beta.apk</code>.</p>
+          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalFiles-1.1.apk</code>.</p>
         </div>
         <div class="step">
           <h3>Allow the source</h3>
@@ -230,7 +230,7 @@
       <div class="prose" style="margin-top:34px">
         <h2>Requirements</h2>
         <ul>
-          <li>Android 5.0 (API 21) or newer</li>
+          <li>Android 7.0 (API 24) or newer</li>
           <li>"All files access" permission for full storage management</li>
           <li>Wi-Fi Direct hardware for the direct mode; the other two modes work without it</li>
         </ul>
