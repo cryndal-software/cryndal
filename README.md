@@ -26,6 +26,8 @@ This repository only holds the landing site. Each app keeps its own repository.
 | `pdf.html` | Cryndal PDF: download box, screenshots, features, requirements |
 | `about.html` | Story, rules the apps follow, how they are built |
 | `privacy.html` | Site and app privacy, in plain words |
+| `report.html` | Bug report form: pick an app, describe it, attach a file, leave an email |
+| `thanks.html` | Shown after a report is sent (`noindex`) |
 | `404.html` | Not-found page (Cloudflare serves this automatically) |
 
 ## Files
