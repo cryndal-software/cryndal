@@ -65,7 +65,7 @@
       "softwareVersion": "2.0.0",
       "fileSize": "3.2MB",
       "url": "https://cryndal.pages.dev/browser",
-      "downloadUrl": "https://github.com/cryndal-software/skyble-browser/releases/latest",
+      "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     },
     {
@@ -75,9 +75,9 @@
       "applicationCategory": "MultimediaApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.3",
-      "fileSize": "2.2MB",
+      "fileSize": "2.3MB",
       "url": "https://cryndal.pages.dev/tube",
-      "downloadUrl": "https://github.com/cryndal-software/skyble-tube/releases/latest",
+      "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/latest",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
     {
@@ -101,7 +101,7 @@
       "softwareVersion": "1.1",
       "fileSize": "2.5MB",
       "url": "https://cryndal.pages.dev/pdf",
-      "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/tag/v1.1",
+      "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     }
   ]
@@ -140,7 +140,7 @@
     {
       "@type": "Question",
       "name": "Can I build it myself?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each repository has a build.sh that needs only JDK 17, the Android SDK build tools and the two jars kept in the repo. No Gradle, no Android Studio." }
+      "acceptedAnswer": { "@type": "Answer", "text": "For Cryndal Browser and Cryndal Tube, yes: each repository has a build.sh that needs only JDK 17 and the Android SDK build tools. Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app." }
     }
   ]
 }
@@ -219,7 +219,7 @@
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="browser.html">Details</a>
-            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/skyble-browser/releases/latest" rel="noopener">Download APK</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/cryndal-browser/releases/latest" rel="noopener">Download APK</a>
             <span class="app-meta">MPL-2.0</span>
           </div>
         </article>
@@ -229,7 +229,7 @@
             <img src="assets/tube-icon.png" width="54" height="54" alt="">
             <div>
               <h3>Cryndal Tube</h3>
-              <span class="sub">Version 1.3 · 2.2 MB</span>
+              <span class="sub">Version 1.3 · 2.3 MB</span>
             </div>
           </div>
           <p>A standalone downloader for YouTube links. Share a video from any app or paste a link, and it lands in your Downloads folder as one MP4.</p>
@@ -241,7 +241,7 @@
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="tube.html">Details</a>
-            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/skyble-tube/releases/latest" rel="noopener">Download APK</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/cryndal-tube/releases/latest" rel="noopener">Download APK</a>
             <span class="app-meta">GPL-3.0</span>
           </div>
         </article>
@@ -284,7 +284,7 @@
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="pdf.html">Details</a>
-            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/cryndal-pdf/releases/tag/v1.1" rel="noopener">Download APK</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/cryndal-software/cryndal-pdf/releases/latest" rel="noopener">Download APK</a>
             <span class="app-meta">MPL-2.0</span>
           </div>
         </article>
@@ -334,7 +334,7 @@
         <div class="stat"><b>4</b><span>apps released</span></div>
         <div class="stat"><b>3.2 MB</b><span>browser APK</span></div>
         <div class="stat"><b>0</b><span>trackers or accounts</span></div>
-        <div class="stat"><b>1</b><span>person, no company behind it</span></div>
+        <div class="stat"><b>1</b><span>person behind the four apps</span></div>
       </div>
     </div>
   </section>
@@ -349,7 +349,7 @@
       <div class="steps">
         <div class="step">
           <h3>Download the APK</h3>
-          <p>Pick the app, open its latest release, tap the <code>.apk</code> file. About 3 MB.</p>
+          <p>Pick the app, open its latest release, tap the <code>.apk</code> file. Between 1.7 MB and 3.2 MB, depending on the app.</p>
         </div>
         <div class="step">
           <h3>Allow this source</h3>
@@ -357,7 +357,7 @@
         </div>
         <div class="step">
           <h3>Install and open</h3>
-          <p>Updates install over the old version. Settings, tabs and downloads stay where they are.</p>
+          <p>Updates install over the old version and settings stay in place. Cryndal Browser 2.0 is a new package, so the old Skyble Browser has to be removed first; take a backup from Profile → Backup before you do.</p>
         </div>
       </div>
     </div>
@@ -384,7 +384,7 @@
         </details>
         <details>
           <summary>Will it work on my phone?</summary>
-          <p>Android 5.0 or newer, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones.</p>
+          <p>Android 5.0 or newer for the browser, Tube and PDF; Cryndal Files needs Android 7.0. The apps are light enough for 1 GB RAM phones.</p>
         </details>
         <details>
           <summary>What is the latest version?</summary>
@@ -392,7 +392,7 @@
         </details>
         <details>
           <summary>Can I build it myself?</summary>
-          <p>Yes. Each repository has a <code>build.sh</code> that needs only JDK 17, the Android SDK build tools and the two jars kept in the repo. No Gradle, no Android Studio.</p>
+          <p>For Cryndal Browser and Cryndal Tube, yes: each repository has a <code>build.sh</code> that needs only JDK 17 and the Android SDK build tools. Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app.</p>
         </details>
       </div>
     </div>
