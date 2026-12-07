@@ -398,3 +398,29 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Feature highlights — the big ones first */
+.hl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.hl {
+  position: relative; overflow: hidden;
+  background: var(--panel); border: 1px solid var(--line-soft);
+  border-radius: 14px; padding: 24px 24px 24px 28px;
+}
+.hl::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--grad); }
+.hl .tag {
+  display: inline-block; margin-bottom: 8px;
+  font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--cyan);
+}
+.hl h3 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.01em; }
+.hl p { margin: 0; color: var(--muted); font-size: 15px; }
+.hl ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+.hl li { margin-bottom: 6px; }
+.hl.wide { grid-column: 1 / -1; }
+.hl.wide h3 { font-size: 24px; }
+
+@media (max-width: 900px) {
+  .hl-grid { grid-template-columns: 1fr; }
+  .hl.wide { grid-column: auto; }
+  .hl.wide h3 { font-size: 21px; }
+}

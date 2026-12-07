@@ -112,6 +112,66 @@
   <section>
     <div class="wrap">
       <div class="sec-head">
+        <p class="eyebrow">Highlights</p>
+        <h2>The six things it does that most file managers do not</h2>
+        <p>Everything else is below, in order.</p>
+      </div>
+
+      <div class="hl-grid">
+        <div class="hl wide">
+          <span class="tag">Offline transfer</span>
+          <h3>Send a folder to the phone next to you, with no router and no account</h3>
+          <p>Three ways to move files between devices, all local, all free.</p>
+          <ul>
+            <li><strong>Wi-Fi Direct:</strong> the two phones pair directly. No router, no mobile data, no internet.</li>
+            <li><strong>Same Wi-Fi or hotspot:</strong> both phones on one network find each other and list themselves by name.</li>
+            <li><strong>Browser and QR:</strong> the sender starts a small page, the receiver scans the code or opens the address on a PC. Folders are zipped on the fly, so one link carries a whole folder.</li>
+            <li>The receiver accepts before anything is written, progress shows on both screens, and an existing name gets a number instead of being overwritten.</li>
+          </ul>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Root and Shizuku</span>
+          <h3>Reach <code>Android/data</code> and <code>Android/obb</code> without a PC</h3>
+          <p>Scoped storage stops most file managers at the door. With Shizuku running, or root, Cryndal Files walks in: private app folders, game OBB files, the system partition, with a real R/W or R/O check before it writes.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Archives</span>
+          <h3>Look inside an archive before you unpack it</h3>
+          <p>Zip, 7z and RAR open in place and extract to the folder you pick. Create a zip from a selection or a whole folder. Encrypted zips are listed, not decrypted.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">APK inspector</span>
+          <h3>Open an APK and read what is in it</h3>
+          <p>Package name, version, SDK range, permissions, components and the signing certificate, without installing anything. Pull the APK out of an installed app and share it, or hand it to the installer.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Apps</span>
+          <h3>Every installed app in one searchable list</h3>
+          <p>Size and version for each app, user apps only with a tap, sort by name or size, launch, inspect, back up the APK, or uninstall. Split APKs come out as a single package.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Editor</span>
+          <h3>A code editor that opens from the file list</h3>
+          <p>Kotlin, Java, Python, C++, HTML, JS, JSON, XML, Markdown and shell get syntax colouring, line numbers, find and replace, and a save that does not lose the file.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Size and privacy</span>
+          <h3>2.3 MB, Android 5.0 and up, nothing phoning home</h3>
+          <p>No ads, no analytics, no account, no cloud. The only outside request is the update check against GitHub, and transfers never leave your own network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
         <p class="eyebrow">What's new</p>
         <h2>Everything in 2.0</h2>
         <p>One release, the whole transfer side rewritten.</p>
@@ -152,6 +212,11 @@
   </section>
 
   <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Screens</p>
+        <h2>What it looks like</h2>
+      </div>
       <div class="shots">
         <div class="shot"><img src="assets/shots/files-1.png" loading="lazy" alt="Home screen with storage cards, categories and shortcuts"></div>
         <div class="shot"><img src="assets/shots/files-2.png" loading="lazy" alt="Bookmarks drawer listing storage, folders and categories"></div>
@@ -166,7 +231,7 @@
       <div class="sec-head">
         <p class="eyebrow">Features</p>
         <h2>Files, and the awkward parts handled</h2>
-        <p>One APK, no plugins, no subscriptions.</p>
+        <p>A to Z in one APK. No plugins, no subscriptions.</p>
       </div>
 
       <div class="card-grid">
@@ -194,9 +259,11 @@
         <div class="card">
           <h3>Archives</h3>
           <ul>
+            <li>Zip, 7z and RAR open and extract</li>
             <li>Zip a selection, or a whole folder, into one file</li>
-            <li>Extract ZIP archives safely, with zip-slip protection</li>
-            <li>Open a zip and look inside before extracting</li>
+            <li>Extract here, or into a folder you name</li>
+            <li>Open an archive and look inside before extracting</li>
+            <li>Encrypted zips are listed, not decrypted</li>
           </ul>
         </div>
 
@@ -206,6 +273,8 @@
             <li>Image thumbnails, larger tiles for pictures and audio</li>
             <li>Full-screen image viewer with pinch zoom</li>
             <li>Text viewer for logs, notes and config files</li>
+            <li>Code editor with syntax colouring and find and replace</li>
+            <li>APK inspector: manifest, components, certificate, dex</li>
             <li>Opening unknown files hands them to the right app</li>
           </ul>
         </div>
@@ -216,7 +285,7 @@
             <li>Search inside the current folder</li>
             <li>Bookmarks for the folders you actually use</li>
             <li>Recent files from the last seven days</li>
-            <li>Categories for apps, audio, documents, images and video</li>
+            <li>Categories for apps, audio, documents, images and video, collected from the whole storage</li>
           </ul>
         </div>
 
@@ -226,8 +295,29 @@
             <li><strong>Wi-Fi Direct:</strong> two phones connect directly, no router or internet</li>
             <li><strong>Same Wi-Fi or hotspot:</strong> find every phone running the app on the network</li>
             <li><strong>Browser:</strong> open the address on a PC and download the files</li>
+            <li>QR codes start a transfer in one scan</li>
             <li>Live progress on both phones, folders zipped on the fly</li>
             <li>Files land in <code>Download/CryndalShare</code>, same names never overwritten</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Root and Shizuku</h3>
+          <ul>
+            <li>With Shizuku, no root needed for <code>Android/data</code> and <code>Android/obb</code></li>
+            <li>With root, the whole file system, system partitions included</li>
+            <li>Read/write or read-only is detected per mount</li>
+            <li>Works on Android 11 through 16</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Installed apps</h3>
+          <ul>
+            <li>Every app with its size, version and package name</li>
+            <li>Search by app name or package, user apps only with a tap</li>
+            <li>Sort by name or size</li>
+            <li>Launch, inspect, share the APK, back it up to Downloads, or uninstall</li>
           </ul>
         </div>
 
@@ -262,7 +352,7 @@
       <div class="steps">
         <div class="step">
           <h3>Get the file</h3>
-          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalFiles-1.1.apk</code>.</p>
+          <p>Tap Download APK. The latest release opens on GitHub; pick <code>CryndalFiles-2.0.apk</code>.</p>
         </div>
         <div class="step">
           <h3>Allow the source</h3>
