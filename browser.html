@@ -63,9 +63,9 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "url": "https://cryndal.xyz/browser",
   "logo": {
     "@type": "ImageObject",
-    "url": "https://cryndal.xyz/browsericon.png",
-    "width": 512,
-    "height": 512
+    "url": "https://cryndal.xyz/assets/appicon-400.png",
+    "width": 400,
+    "height": 400
   },
   "sameAs": [
     "https://github.com/cryndal-software/cryndal-browser"
@@ -87,8 +87,8 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "description": "A small, fast web browser for Android with tabs, an ad and tracker host blocker, dark mode, English or Bengali interface, Material You theming on Android 12+, automatic page translation, its own video player for web and downloaded video, and a built-in downloader that saves YouTube video at 1080p and 720p as MP4 plus video, audio and files from other sites. Pages are drawn by the Android System WebView, so the app stays small.",
   "featureList": ["Saved passwords filled with one tap", "Password vault behind the phone lock, encrypted on device", "Chrome CSV import and encrypted backup", "Built-in video player with swipe brightness and volume", "Tab screen with square page previews", "Choice of built-in or third-party download manager", "YouTube video download in 1080p and 720p", "Media downloads from other sites", "No tab limit", "Ad and tracker host blocking", "Dark mode", "English and Bengali interface", "Material You theming on Android 12+", "Automatic page translation"],
   "url": "https://cryndal.xyz/browser",
-  "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/latest",
-  "installUrl": "https://github.com/cryndal-software/cryndal-browser/releases/latest",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/download/v2.0.0/CryndalBrowser-2.0.0.apk",
+  "installUrl": "https://cryndal.xyz/download/browser",
   "screenshot": [
     "https://cryndal.xyz/assets/shots/1.jpg",
     "https://cryndal.xyz/assets/shots/2.jpg",
@@ -98,7 +98,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "license": "https://mozilla.org/MPL/2.0/",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Cryndal Software", "url": "https://github.com/cryndal-software" },
+  "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
   "sameAs": ["https://github.com/cryndal-software/cryndal-browser"]
 }
 </script>
@@ -220,6 +220,7 @@ ol.steps li{margin:12px 0}
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html#apps">Apps</a>
+      <a href="download.html">Download</a>
       <a href="index.html#why">Why Cryndal</a>
       <a href="bn">বাংলা</a>
       <a href="about.html">About</a>
@@ -243,10 +244,10 @@ ol.steps li{margin:12px 0}
         picks up video, audio and files, and whatever you play opens in the app's own player
         with swipe controls. No ads, no tracking, no account.</p>
       <div class="btns">
-        <a class="btn primary" href="download">Download the APK</a>
+        <a class="btn primary" href="/download/browser">Download the APK</a>
         <a class="btn ghost" href="https://github.com/cryndal-software/cryndal-browser">Source code</a>
       </div>
-      <p class="meta" style="margin:14px 0 0;font-size:14px;color:#9dc0f5">Version 2.0.0 · 3.2 MB · released 4 December 2026 · <a href="download" style="color:#dbe8ff">all download details</a></p>
+      <p class="meta" style="margin:14px 0 0;font-size:14px;color:#9dc0f5">Version 2.0.0 · 3.2 MB · released 4 December 2026 · <a href="/download/browser" style="color:#dbe8ff">all download details</a></p>
       <div class="facts">
         <span>Android 5.0+</span><span>3.2 MB</span><span>MPL-2.0</span><span>Video player</span><span>YouTube 1080p</span><span>No ads · No trackers</span>
       </div>
@@ -272,7 +273,7 @@ ol.steps li{margin:12px 0}
 <section id="player">
   <div class="wrap">
     <h2>Watch it in the browser, not in a second app</h2>
-    <p class="sub">New in 1.3.0. Press play on a video in a page and the app's own player
+    <p class="sub">Press play on a video in a page and the app's own player
       takes over, with real controls instead of the small box the site gives you. The videos
       you downloaded open in the same player when you tap them in the download list.</p>
     <div class="grid">
@@ -389,9 +390,8 @@ ol.steps li{margin:12px 0}
     <div>
       <h2>Why it is so small</h2>
       <p>Cryndal does not carry a browser engine. It uses the Android System WebView that ships
-        with your phone and updates through the Play Store. That is why the download is a few
-        hundred kilobytes instead of a hundred megabytes, and why engine security fixes arrive
-        without an app update.</p>
+        with your phone and updates through the Play Store. That is why the whole app is 3.2 MB
+        instead of a hundred megabytes, and why engine security fixes arrive without an app update.</p>
       <p>The engine receives security fixes through the Play Store, so the browser stays
         current without waiting for a new app build.</p>
     </div>
@@ -409,11 +409,12 @@ ol.steps li{margin:12px 0}
 <section id="install">
   <div class="wrap">
     <h2>Install in three steps</h2>
-    <p class="sub">No store account needed. Install the new app over the old one after
-      uninstalling Skyble Browser, and updates from 2.0.0 onward install straight over it.</p>
+    <p class="sub">No store account needed. 2.0.0 is a new app with a new package name, so
+      uninstall Skyble Browser before installing it; updates from 2.0.0 onward then install
+      straight over it.</p>
     <ol class="steps">
-      <li>Download <strong>CryndalBrowser-2.0.0.apk</strong> from the
-        <a href="https://github.com/cryndal-software/cryndal-browser/releases/latest">latest release</a>.</li>
+      <li>Open the <a href="/download/browser">download page</a> and tap
+        <strong>Download CryndalBrowser-2.0.0.apk</strong>.</li>
       <li>Open the file. If Android asks, allow installs from your browser or file manager.</li>
       <li>Tap Install. Open the app, then set it as your default browser from the menu if you want.</li>
     </ol>
@@ -427,7 +428,7 @@ ol.steps li{margin:12px 0}
   <div class="wrap">
     <h2>Where to get the official build</h2>
     <p class="sub">Every release is published on GitHub with the APK attached, and the same file is
-      linked from the <a href="download">download page</a> on this site.</p>
+      linked from the <a href="/download/browser">download page</a> on this site.</p>
     <div class="grid">
       <div class="card"><div class="k">Source</div><h3>GitHub Releases</h3>
         <p>The release page lists every version with its APK, release notes and date. The newest
@@ -445,7 +446,7 @@ ol.steps li{margin:12px 0}
 <section id="bn" class="bn">
   <div class="wrap">
     <h2>বাংলায় ক্রিন্ডাল ব্রাউজার</h2>
-    <p class="sub">অ্যান্ড্রয়েডের জন্য হালকা ও দ্রুত ব্রাউজার। এক মেগাবাইটেরও কম, বাংলা ইন্টারফেস,
+    <p class="sub">অ্যান্ড্রয়েডের জন্য হালকা ও দ্রুত ব্রাউজার। পুরো অ্যাপ ৩.২ মেগাবাইট, বাংলা ইন্টারফেস,
       ট্যাব, বিজ্ঞাপন ব্লকার, ডাউনলোড ও রাতের মোড সব বিনামূল্যে। কোনো বিজ্ঞাপন নেই,
       কোনো ট্র্যাকিং নেই, অ্যাকাউন্টও লাগে না।</p>
     <p class="sub">ইউটিউবের ভিডিও ব্রাউজারের ভেতর থেকেই নামানো যায়, ১০৮০p পর্যন্ত, সাধারণ MP4
@@ -557,8 +558,8 @@ ol.steps li{margin:12px 0}
       <li>Smaller fixed set of request headers, faster first paint on slow connections.</li>
     </ul>
 
-    <p class="sub" style="margin-top:22px">The 1.3.1 download is 3.2 MB. The extra 2 MB is the
-      ExoPlayer engine; nothing else in the app grew.</p>
+    <p class="sub" style="margin-top:22px">2.0.0 is 3.2 MB. About 2 MB of that is the
+      ExoPlayer engine that arrived in 1.3.0; the rest of the app has barely changed size.</p>
   </div>
 </section>
 
