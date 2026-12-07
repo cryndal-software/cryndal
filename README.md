@@ -2,7 +2,7 @@
 
 Brand home for the Cryndal Android app family.
 
-- **Site:** https://cryndal.pages.dev/
+- **Site:** https://cryndal.xyz/
 - **Apps:** Cryndal Browser, Cryndal Tube, Cryndal Files, Cryndal PDF
 - **Contact:** contact.cryndal@gmail.com
 
@@ -56,4 +56,4 @@ Every page keeps, in its `<head>`:
 
 No build. Edit a file, commit, push to `main`, and Cloudflare Pages deploys it.
 The `skyble-software/skyble` repository is the Pages source for
-https://cryndal.pages.dev/.
+https://cryndal.xyz/.

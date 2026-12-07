@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryndal — small, fast Android apps</title>
@@ -9,7 +11,7 @@
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
 <meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
-<link rel="canonical" href="https://cryndal.pages.dev/">
+<link rel="canonical" href="https://cryndal.xyz/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -22,8 +24,8 @@
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal — small, fast Android apps">
 <meta property="og:description" content="A browser with a downloader and video player built in, a YouTube downloader, a file manager with offline transfer, and a PDF app. Free, no ads, no account.">
-<meta property="og:url" content="https://cryndal.pages.dev/">
-<meta property="og:image" content="https://cryndal.pages.dev/assets/shots/2.png">
+<meta property="og:url" content="https://cryndal.xyz/">
+<meta property="og:image" content="https://cryndal.xyz/assets/shots/2.png">
 <meta property="og:image:alt" content="Cryndal Browser tab grid on a phone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cryndal — small, fast Android apps">
@@ -35,12 +37,12 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://cryndal.pages.dev/#org",
+      "@id": "https://cryndal.xyz/#org",
       "name": "Cryndal Software",
-      "url": "https://cryndal.pages.dev/",
+      "url": "https://cryndal.xyz/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://cryndal.pages.dev/assets/logo.png",
+        "url": "https://cryndal.xyz/assets/logo.png",
         "width": 512,
         "height": 512
       },
@@ -50,10 +52,10 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://cryndal.pages.dev/#site",
-      "url": "https://cryndal.pages.dev/",
+      "@id": "https://cryndal.xyz/#site",
+      "url": "https://cryndal.xyz/",
       "name": "Cryndal",
-      "publisher": { "@id": "https://cryndal.pages.dev/#org" },
+      "publisher": { "@id": "https://cryndal.xyz/#org" },
       "inLanguage": "en"
     },
     {
@@ -64,7 +66,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "2.0.0",
       "fileSize": "3.2MB",
-      "url": "https://cryndal.pages.dev/browser",
+      "url": "https://cryndal.xyz/browser",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     },
@@ -76,7 +78,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.3",
       "fileSize": "2.3MB",
-      "url": "https://cryndal.pages.dev/tube",
+      "url": "https://cryndal.xyz/tube",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/latest",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
@@ -88,7 +90,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "2.0",
       "fileSize": "2.3MB",
-      "url": "https://cryndal.pages.dev/files",
+      "url": "https://cryndal.xyz/files",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     },
@@ -100,7 +102,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "softwareVersion": "1.1",
       "fileSize": "2.5MB",
-      "url": "https://cryndal.pages.dev/pdf",
+      "url": "https://cryndal.xyz/pdf",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/latest",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     }

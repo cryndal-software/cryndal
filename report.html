@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Report a bug — Cryndal</title>
@@ -9,7 +11,7 @@
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
 <meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
-<link rel="canonical" href="https://cryndal.pages.dev/report">
+<link rel="canonical" href="https://cryndal.xyz/report">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -22,8 +24,8 @@
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Report a bug — Cryndal">
 <meta property="og:description" content="Pick an app, describe the problem, attach a screenshot and leave your email. Reports go straight to the developer.">
-<meta property="og:url" content="https://cryndal.pages.dev/report">
-<meta property="og:image" content="https://cryndal.pages.dev/assets/logo.png">
+<meta property="og:url" content="https://cryndal.xyz/report">
+<meta property="og:image" content="https://cryndal.xyz/assets/logo.png">
 <meta property="og:image:alt" content="Cryndal logo">
 <meta name="twitter:card" content="summary">
 
@@ -31,12 +33,12 @@
 {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "url": "https://cryndal.pages.dev/report",
+  "url": "https://cryndal.xyz/report",
   "name": "Report a bug — Cryndal",
   "mainEntity": {
     "@type": "Organization",
     "name": "Cryndal Software",
-    "url": "https://cryndal.pages.dev/",
+    "url": "https://cryndal.xyz/",
     "email": "report.cryndal@gmail.com"
   }
 }
@@ -46,8 +48,8 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.pages.dev/" },
-    { "@type": "ListItem", "position": 2, "name": "Report a bug", "item": "https://cryndal.pages.dev/report" }
+    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.xyz/" },
+    { "@type": "ListItem", "position": 2, "name": "Report a bug", "item": "https://cryndal.xyz/report" }
   ]
 }
 </script>
@@ -89,7 +91,7 @@
       <form class="form" action="https://formsubmit.co/report.cryndal@gmail.com" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Cryndal bug report">
         <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://cryndal.pages.dev/thanks.html">
+        <input type="hidden" name="_next" value="https://cryndal.xyz/thanks.html">
         <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
@@ -101,7 +103,7 @@
             <option>Cryndal Tube</option>
             <option>Cryndal Files</option>
             <option>Cryndal PDF</option>
-            <option>Website (cryndal.pages.dev)</option>
+            <option>Website (cryndal.xyz)</option>
             <option>Something else</option>
           </select>
         </div>
