@@ -21,7 +21,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal Files — file manager with offline transfer">
-<meta property="og:description" content="Browse, move, zip and preview files. Send them to another phone over Wi-Fi Direct, Wi-Fi or a PC browser. 1.7 MB, no ads, no tracking.">
+<meta property="og:description" content="Browse, move, zip and preview files. Send them to another phone over Wi-Fi Direct, Wi-Fi or a PC browser. 2.3 MB, no ads, no tracking.">
 <meta property="og:url" content="https://cryndal.pages.dev/files">
 <meta property="og:image" content="https://cryndal.pages.dev/assets/shots/files-1.png">
 <meta property="og:image:alt" content="Cryndal Files home screen">
@@ -33,9 +33,9 @@
   "@type": "SoftwareApplication",
   "name": "Cryndal Files",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Android 7.0+",
-  "softwareVersion": "1.1",
-  "fileSize": "1.7MB",
+  "operatingSystem": "Android 5.0+",
+  "softwareVersion": "2.0",
+  "fileSize": "2.3MB",
   "url": "https://cryndal.pages.dev/files",
   "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/latest",
   "codeRepository": "https://github.com/cryndal-software/cryndal-files",
@@ -93,9 +93,9 @@
       <div class="dl-box">
         <img src="assets/files-icon.png" width="64" height="64" alt="" style="border-radius:16px">
         <div class="dl-text">
-          <h3>Version 1.1</h3>
-          <p>Android 7.0 and newer · 1.7 MB · released 5 December 2026 · MPL-2.0</p>
-          <p class="mono">CryndalFiles-1.1.apk</p>
+          <h3>Version 2.0</h3>
+          <p>Android 5.0 and newer · 2.3 MB · released 7 December 2026 · MPL-2.0</p>
+          <p class="mono">CryndalFiles-2.0.apk</p>
         </div>
         <a class="btn btn-primary" href="https://github.com/cryndal-software/cryndal-files/releases/latest" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -104,7 +104,7 @@
       </div>
 
       <div class="note" style="margin-top:18px">
-        <strong>Version 1.1</strong> is the first release of the Kotlin and Compose rebuild: 1.7 MB, signed with the Cryndal release key, and it installs over an older <code>com.cryndal.files</code> build. The release page has the full notes and the SHA-256.
+        <strong>Version 2.0</strong> is the big one: the send and receive side is rebuilt around Wi-Fi Direct, the local network and a browser link, QR codes join a transfer, there is an Apps screen, media categories, 7z and RAR support, Shizuku and root access, and the app now runs on Android 5.0. 2.3 MB, signed with the Cryndal release key, and it installs over 1.1. The release page has the full notes and the SHA-256.
       </div>
     </div>
   </section>
@@ -112,9 +112,46 @@
   <section>
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">Screens</p>
-        <h2>What it looks like</h2>
+        <p class="eyebrow">What's new</p>
+        <h2>Everything in 2.0</h2>
+        <p>One release, the whole transfer side rewritten.</p>
       </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Wi-Fi Direct</h3>
+          <p>Two phones pair directly. No router, no mobile data, no account. The receiving phone appears in the list and one tap sends the files.</p>
+        </div>
+
+        <div class="card">
+          <h3>Same Wi-Fi</h3>
+          <p>Both phones on one network find each other by themselves. Manual IP entry is still there for networks that block discovery.</p>
+        </div>
+
+        <div class="card">
+          <h3>Browser link and QR</h3>
+          <p>The sending phone starts a small page with a QR code. Scan it or open the address on a PC. Folders are zipped on the fly, so one link carries a whole folder.</p>
+        </div>
+
+        <div class="card">
+          <h3>Apps screen</h3>
+          <p>Every installed app with its size and version. Search, sort, hide system apps, launch, share the APK, look inside it, or uninstall.</p>
+        </div>
+
+        <div class="card">
+          <h3>Archives and Shizuku</h3>
+          <p>Zip, 7z and RAR open and extract. With Shizuku or root, <code>Android/data</code> and <code>Android/obb</code> are reachable without a PC.</p>
+        </div>
+
+        <div class="card">
+          <h3>Android 5.0 and newer</h3>
+          <p>The minimum drops from API 24 to API 21, so the app reaches older phones. Media categories collect files from the whole storage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
       <div class="shots">
         <div class="shot"><img src="assets/shots/files-1.png" loading="lazy" alt="Home screen with storage cards, categories and shortcuts"></div>
         <div class="shot"><img src="assets/shots/files-2.png" loading="lazy" alt="Bookmarks drawer listing storage, folders and categories"></div>
@@ -244,7 +281,7 @@
       <div class="prose" style="margin-top:34px">
         <h2>Requirements</h2>
         <ul>
-          <li>Android 7.0 (API 24) or newer</li>
+          <li>Android 5.0 (API 21) or newer</li>
           <li>"All files access" permission for full storage management</li>
           <li>Wi-Fi Direct hardware for the direct mode; the other two modes work without it</li>
         </ul>
