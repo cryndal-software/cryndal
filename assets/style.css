@@ -424,3 +424,12 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
   .hl.wide { grid-column: auto; }
   .hl.wide h3 { font-size: 21px; }
 }
+
+/* Nine shots fit a 3 by 3 block */
+.shots.nine { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) {
+  .shots.nine { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+  .shots.nine { grid-template-columns: 1fr; }
+}
