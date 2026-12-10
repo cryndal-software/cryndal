@@ -433,3 +433,57 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
 @media (max-width: 700px) {
   .shots.three { grid-template-columns: 1fr; }
 }
+
+/* Screenshot gallery: always three per row, each one opens in a viewer */
+.shots.three.gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
+.gal figure { margin: 0; min-width: 0; }
+.gal a {
+  display: block; background: #05080f; border: 1px solid #22304d;
+  border-radius: 16px; padding: 5px; cursor: zoom-in;
+  transition: border-color .18s, transform .18s;
+}
+.gal a:hover, .gal a:focus-visible { border-color: #3a5580; transform: translateY(-2px); }
+.gal img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.gal figcaption {
+  margin-top: 7px; text-align: center; font-size: 12.5px;
+  color: var(--muted-2); line-height: 1.35;
+}
+@media (max-width: 700px) {
+  .shots.three.gal { gap: 9px; }
+  .gal a { border-radius: 12px; padding: 4px; }
+  .gal img { border-radius: 9px; }
+  .gal figcaption { font-size: 11px; margin-top: 5px; }
+}
+
+/* Full size viewer for the gallery */
+.lightbox {
+  position: fixed; inset: 0; z-index: 200; display: none;
+  place-items: center; padding: 18px;
+  background: rgba(4, 8, 18, .94); backdrop-filter: blur(4px);
+}
+.lightbox.on { display: grid; }
+.lightbox img {
+  max-width: min(94vw, 480px); max-height: 84vh; width: auto; height: auto;
+  border-radius: 16px; border: 1px solid #2b3a5a; background: #05080f;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65);
+}
+.lightbox button {
+  position: absolute; display: grid; place-items: center;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  border: 1px solid #31425f; background: rgba(11, 16, 32, .85);
+  color: #e8eefc; font-size: 24px; line-height: 1; cursor: pointer;
+}
+.lightbox button:hover { background: #16233d; }
+.lb-close { top: 14px; right: 14px; font-size: 26px; }
+.lb-prev { left: 10px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 10px; top: 50%; transform: translateY(-50%); }
+.lb-count {
+  position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%);
+  font-size: 13px; color: var(--muted-2); letter-spacing: .04em;
+}
+@media (max-width: 700px) {
+  .lightbox { padding: 12px; }
+  .lb-prev { left: 4px; }
+  .lb-next { right: 4px; }
+  .lb-close { top: 8px; right: 8px; }
+}
