@@ -487,3 +487,7 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
   .lb-next { right: 4px; }
   .lb-close { top: 8px; right: 8px; }
 }
+
+/* keep every gallery narrow enough to read on a phone */
+.shots.three.gal { max-width: 620px; margin-left: auto; margin-right: auto; }
+@media (max-width: 560px) { .shots.three.gal { max-width: none; } }
