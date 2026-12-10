@@ -27,6 +27,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: var(--font);
   line-height: 1.6;
   background: var(--ink);
@@ -83,6 +84,7 @@ a:hover { color: #a8ccff; }
 }
 
 .brand {
+  flex: none;
   display: inline-flex; align-items: center; gap: 10px;
   text-decoration: none; color: var(--text); font-weight: 650;
   font-size: 18px; letter-spacing: -0.2px;
@@ -390,7 +392,8 @@ details p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
   section { padding: 40px 0; }
   .nav a { padding: 8px 9px; font-size: 13.5px; }
   .nav a.gh { display: none; }
-  .site-header .wrap { gap: 8px; min-height: 58px; }
+  .site-header .wrap { gap: 8px; min-height: 58px; flex-wrap: wrap; padding-top: 6px; padding-bottom: 6px; }
+  .nav { flex-wrap: wrap; justify-content: flex-end; }
   .foot-grid { gap: 24px; }
   .dl-box { padding: 20px; }
 }
