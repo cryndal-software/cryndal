@@ -83,11 +83,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       "operatingSystem": "Android 5.0+",
       "applicationCategory": "MultimediaApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "softwareVersion": "1.3",
-      "fileSize": "2.3MB",
-      "description": "YouTube downloader for Android: paste or share a link, pick 360p to 1080p, and get one MP4 in Downloads. 2.3 MB.",
+      "softwareVersion": "2.0",
+      "fileSize": "4.7MB",
+      "description": "Downloader and player in 4.7 MB: 4K video and 320 kbps audio from YouTube, Facebook, Instagram, TikTok and X, background downloads with progress notifications, subtitles, picture-in-picture and a built-in media player.",
       "url": "https://cryndal.xyz/tube",
-      "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/download/v1.3/SkybleTube-1.3.apk",
+      "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/download/v2.0/CryndalTube-2.0-release.apk",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
     {
@@ -147,12 +147,12 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     {
       "@type": "Question",
       "name": "What is the latest version?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Browser 3.0 (10 December 2026), Cryndal Tube 1.3, Cryndal Files 2.0 (7 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Tube 2.0 (13 December 2026), Cryndal Browser 3.0 (10 December 2026), Cryndal Files 2.0 (7 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
     },
     {
       "@type": "Question",
       "name": "Can I build it myself?",
-      "acceptedAnswer": { "@type": "Answer", "text": "For Cryndal Browser and Cryndal Tube, yes: each repository has a build.sh that needs only JDK 17 and the Android SDK build tools. Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Cryndal Browser has a build.sh that needs only JDK 17 and the Android SDK build tools. Cryndal Tube, Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository." }
     }
   ]
 }
@@ -188,7 +188,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <div>
         <p class="badge"><span class="dot"></span> Free · No ads · No account</p>
         <h1>Small apps that <span class="grad">do the big jobs</span></h1>
-        <p class="lede">Small download, nothing missing. Cryndal builds the tools an Android phone actually needs: a browser with a downloader and a video player inside it, a YouTube downloader, a file manager that moves files between phones without a router, and a PDF app that scans, reads, writes and signs documents offline.</p>
+        <p class="lede">Small download, nothing missing. Cryndal builds the tools an Android phone actually needs: a browser with a downloader and a video player inside it, a video downloader that plays what it saves, a file manager that moves files between phones without a router, and a PDF app that scans, reads, writes and signs documents offline.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="browser.html">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -239,18 +239,18 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 
         <article class="app-card">
           <div class="app-top">
-            <img src="assets/tube-icon.png" width="54" height="54" alt="" decoding="async" loading="lazy">
+            <img src="assets/tube-icon.png?v=2" width="54" height="54" alt="" style="border-radius:14px" decoding="async" loading="lazy">
             <div>
               <h3>Cryndal Tube</h3>
-              <span class="sub">Version 1.3 · 2.3 MB</span>
+              <span class="sub">Version 2.0 · 4.7 MB</span>
             </div>
           </div>
-          <p>A standalone downloader for YouTube links. Share a video from any app or paste a link, and it lands in your Downloads folder as one MP4.</p>
+          <p>A downloader and a player in one: search inside the app or drop in a link, take 4K video or 320 kbps audio from YouTube, Facebook, Instagram, TikTok or X, and watch the result right there with subtitles and picture-in-picture.</p>
           <ul class="feat-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Its own icon and window, not a plugin</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Picture and sound joined into one MP4</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Download, Pending and Done lists</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Share sheet support and update check</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> 4K video, 320 kbps audio, five sites</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Multi-threaded downloads, background service</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Player with subtitles, speed, PiP, sleep timer</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Search tab, home feed, share sheet, update check</li>
           </ul>
           <div class="app-foot">
             <a class="btn btn-primary btn-sm" href="tube.html">Details</a>
@@ -303,7 +303,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         </article>
       </div>
       <div class="note" style="margin-top:18px">
-        <strong>Latest release:</strong> Cryndal Browser 3.0 (10 December 2026) is the AI browser: a Kotlin and Compose rewrite with an AI assistant inside the tab bar, a media detector, a new tab grid and browser tools. <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
+        <strong>Latest release:</strong> Cryndal Tube 2.0 (13 December 2026) is a full rebuild: search inside the app, 4K video and 320 kbps audio from five sites, background downloads with progress notifications, and a player with subtitles and picture-in-picture. <strong>Also out:</strong> Cryndal Browser 3.0 (10 December 2026), the AI browser with a media detector and a new tab grid. <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
       </div>
     </div>
   </section>
@@ -401,11 +401,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         </details>
         <details>
           <summary>What is the latest version?</summary>
-          <p>Cryndal Browser 3.0 (10 December 2026), Cryndal Tube 1.3, Cryndal Files 2.0 (7 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes.</p>
+          <p>Cryndal Tube 2.0 (13 December 2026), Cryndal Browser 3.0 (10 December 2026), Cryndal Files 2.0 (7 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes.</p>
         </details>
         <details>
           <summary>Can I build it myself?</summary>
-          <p>For Cryndal Browser and Cryndal Tube, yes: each repository has a <code>build.sh</code> that needs only JDK 17 and the Android SDK build tools. Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app.</p>
+          <p>Yes. Cryndal Browser has a <code>build.sh</code> that needs only JDK 17 and the Android SDK build tools. Cryndal Tube, Cryndal Files and Cryndal PDF are Kotlin and Jetpack Compose projects, so they build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository.</p>
         </details>
       </div>
     </div>

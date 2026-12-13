@@ -5,8 +5,8 @@
 if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cryndal Tube — YouTube downloader for Android</title>
-<meta name="description" content="Cryndal Tube saves YouTube videos as ordinary MP4 files on Android. Share a link or paste it, watch progress in the app, files land in your Downloads folder. 2.3 MB, free, GPL-3.0.">
+<title>Cryndal Tube — 4K video and audio downloader with a built-in player</title>
+<meta name="description" content="Download 4K video and 320 kbps audio from YouTube, Facebook, Instagram, TikTok and X. Search inside the app, background downloads with progress notifications, subtitles, picture-in-picture and a full media player. 4.7 MB, free, GPL-3.0.">
 <meta name="author" content="Cryndal Software">
 <link rel="canonical" href="https://cryndal.xyz/tube">
 <meta name="robots" content="index, follow">
@@ -22,8 +22,8 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
-<meta property="og:title" content="Cryndal Tube — YouTube downloader for Android">
-<meta property="og:description" content="Saves YouTube videos as MP4 straight to Downloads. 2.3 MB, free, GPL-3.0.">
+<meta property="og:title" content="Cryndal Tube — downloader and player in one app">
+<meta property="og:description" content="4K video and 320 kbps audio from YouTube, Facebook, Instagram, TikTok and X. Background downloads, subtitles, picture-in-picture, 4.7 MB.">
 <meta property="og:url" content="https://cryndal.xyz/tube">
 <meta property="og:image" content="https://cryndal.xyz/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -31,7 +31,9 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Cryndal — big features in tiny Android apps">
 <meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cryndal Tube — downloader and player in one app">
+<meta name="twitter:description" content="4K video and 320 kbps audio from YouTube, Facebook, Instagram, TikTok and X, with background downloads and a full player.">
 
 <script type="application/ld+json">
 {
@@ -40,10 +42,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "name": "Cryndal Tube",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Android 5.0+",
-  "softwareVersion": "1.3",
-  "fileSize": "2.3MB",
+  "softwareVersion": "2.0",
+  "fileSize": "4.7MB",
+  "description": "Video and audio downloader in 4.7 MB: 4K from YouTube plus Facebook, Instagram, TikTok and X, multi-threaded downloads with progress notifications, subtitles, picture-in-picture and a built-in media player.",
   "url": "https://cryndal.xyz/tube",
-  "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/download/v1.3/SkybleTube-1.3.apk",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-tube/releases/download/v2.0/CryndalTube-2.0-release.apk",
   "codeRepository": "https://github.com/cryndal-software/cryndal-tube",
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
   "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
@@ -91,23 +94,27 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     <div class="wrap">
       <p class="crumbs"><a href="index.html">Cryndal</a> / Cryndal Tube</p>
       <h1>Cryndal Tube</h1>
-      <p>A standalone downloader for YouTube links. It has its own icon and window, keeps a list of what is downloading, and saves each video as one ordinary MP4 in your Downloads folder.</p>
+      <p>A downloader and a player in one app: search for a video or drop in a link, take 4K video or 320 kbps audio from YouTube, Facebook, Instagram, TikTok or X, and watch the result right there — subtitles, picture-in-picture, sleep timer, the lot. Downloads keep running in the background while you use the phone.</p>
     </div>
   </div>
 
   <section>
     <div class="wrap">
       <div class="dl-box">
-        <img src="assets/tube-icon.png" width="64" height="64" alt="" style="border-radius:16px" decoding="async" loading="lazy">
+        <img src="assets/tube-icon.png?v=2" width="64" height="64" alt="" style="border-radius:16px" decoding="async">
         <div class="dl-text">
-          <h3>Version 1.3</h3>
-          <p>Android 5.0 and newer · 2.3 MB · released 2 December 2026 · GPL-3.0</p>
-          <p class="mono">SkybleTube-1.3.apk</p>
+          <h3>Version 2.0</h3>
+          <p>Android 5.0 and newer · 4.7 MB · released 13 December 2026 · GPL-3.0</p>
+          <p class="mono">CryndalTube-2.0-release.apk</p>
         </div>
         <a class="btn btn-primary" href="/tube/download" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
           Download APK
         </a>
+      </div>
+
+      <div class="note" style="margin-top:18px">
+        <strong>Version 2.0</strong> is a full rebuild in Kotlin and Jetpack Compose, with a new package name, <code>com.cryndal.tube</code>. The downloader, the queue and the player are all in one screen now: a search tab with a home feed, multi-threaded downloads that survive a locked screen, subtitles and an audio studio inside the player. Signed with the Cryndal release key. It is a new package, so the old 1.x build has to be removed first; files already in Downloads are untouched.
       </div>
     </div>
   </section>
@@ -115,48 +122,72 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   <section>
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">Features</p>
-        <h2>How it works</h2>
-        <p>Three lists, one job. Paste a link or send one from another app.</p>
+        <p class="eyebrow">Highlights</p>
+        <h2>What it does that a downloader usually does not</h2>
+        <p>Everything below comes from the app itself, not from a feature list written first.</p>
       </div>
 
-      <div class="card-grid">
-        <div class="card">
-          <h3>Getting a link in</h3>
+      <div class="hl-grid">
+        <div class="hl wide">
+          <span class="tag">Downloader</span>
+          <h3>4K video, 320 kbps audio, and five sites to start from</h3>
+          <p>YouTube links are resolved through NewPipeExtractor with several fallbacks, so a single blocked endpoint does not stop the download. Facebook, Instagram, TikTok and X links have their own extractor. Pick video with sound, video only, or audio only, choose the quality, and the file lands in Downloads.</p>
           <ul>
-            <li>Paste a YouTube address into the app</li>
-            <li>Or share a video from YouTube, a browser or a chat app and pick Cryndal Tube</li>
-            <li>Other apps can call it directly with the <code>com.skyble.tube.DOWNLOAD</code> intent</li>
+            <li><strong>Quality choice:</strong> from 360p up to 4K where the source offers it, audio up to 320 kbps.</li>
+            <li><strong>One file out:</strong> separate picture and sound tracks are joined into a single MP4 on the phone with MediaMuxer; audio-only saves as M4A or MP3.</li>
+            <li><strong>Multi-threaded:</strong> four-megabyte byte ranges in parallel, with an automatic single-thread fallback when a server refuses range requests.</li>
+            <li><strong>Link refresh:</strong> a chunk that gets rejected is retried with a freshly resolved URL instead of failing the whole job.</li>
           </ul>
         </div>
 
-        <div class="card">
-          <h3>Downloading</h3>
-          <ul>
-            <li>Simple files go through Android's own DownloadManager</li>
-            <li>Everything else uses four-megabyte byte ranges, refreshing the link when the server refuses one</li>
-            <li>Separate picture and sound tracks are joined into a single MP4 with MediaMuxer on the phone</li>
-            <li>Download, Pending and Done sections with a progress bar on each</li>
-          </ul>
+        <div class="hl">
+          <span class="tag">Background</span>
+          <h3>Downloads keep going with the screen off</h3>
+          <p>A foreground service keeps the transfer alive while you use other apps. The notification shows live percentage and speed and has its own cancel button, so nothing depends on the app being on screen.</p>
         </div>
 
-        <div class="card">
-          <h3>Where files go</h3>
-          <ul>
-            <li>The public Downloads folder, same as any other download</li>
-            <li>Nothing is reported to Cryndal Browser, and no file is shared anywhere</li>
-            <li>No account, no playlist sync, no history uploaded</li>
-          </ul>
+        <div class="hl">
+          <span class="tag">Player</span>
+          <h3>A real video and audio player, not a preview</h3>
+          <p>Media3-based, with subtitle tracks, playback speed, gesture controls for volume and brightness, rotate and zoom or crop, A-B loop, shuffle and loop-all, and picture-in-picture. It also opens local video and audio files from a file manager, under the name Cryndal Player.</p>
         </div>
 
-        <div class="card">
-          <h3>Updates</h3>
-          <ul>
-            <li>About screen with the website, email and GitHub links</li>
-            <li>Manual update check against the latest GitHub release</li>
-            <li>Updates install over the old build</li>
-          </ul>
+        <div class="hl">
+          <span class="tag">Subtitles and audio</span>
+          <h3>Pick the caption track or load your own</h3>
+          <p>Choose an embedded caption track or open an <code>.srt</code> or <code>.vtt</code> file. Switch audio tracks, mute the track, or play an external audio file over the video — useful for dubs and alternate mixes.</p>
         </div>
+
+        <div class="hl">
+          <span class="tag">Search</span>
+          <h3>Search inside the app, no browser hop</h3>
+          <p>The first tab searches videos and keeps a home feed with trending and recommended rows. Tapping a result goes straight to the quality list. Paste a link instead if you already have one.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Extras</span>
+          <h3>Sleep timer and a share sheet</h3>
+          <p>A sleep timer pauses playback after a set time. Share a link from YouTube or any other app and pick Cryndal Tube; the popup takes it from there. The update check reads the latest GitHub release.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Size and privacy</span>
+          <h3>4.7 MB, Android 5.0 and up, nothing phoning home</h3>
+          <p>No ads, no analytics, no account, no playlist sync. Files go to the public Downloads folder or a folder you pick. The only outside requests are the page you asked for and the GitHub update check.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Screens</p>
+        <h2>What it looks like</h2>
+        <p>The home screen of 2.0, dark theme.</p>
+      </div>
+      <div class="shots one gal">
+        <div class="shot"><img src="assets/shots/tube-1.jpg" loading="lazy" alt="Cryndal Tube home screen with the search box, trending videos and the tab bar"></div>
       </div>
     </div>
   </section>
@@ -170,16 +201,15 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <div class="steps">
         <div class="step">
           <h3>Download</h3>
-          <p>Tap Download APK, then the download button on the next page, and
-            <code>SkybleTube-1.3.apk</code> saves straight from GitHub.</p>
+          <p>Tap Download APK, then the download button on the next page, and <code>CryndalTube-2.0-release.apk</code> saves straight from GitHub.</p>
         </div>
         <div class="step">
-          <h3>Allow the source</h3>
-          <p>Android asks once before installing a file from outside the Play Store.</p>
+          <h3>Remove the old build</h3>
+          <p>2.0 uses the package name <code>com.cryndal.tube</code>, so the previous 1.x install stays side by side. Uninstall it to keep one icon.</p>
         </div>
         <div class="step">
-          <h3>Install and share a link</h3>
-          <p>Open the app, paste a video address, or share one from YouTube and choose Cryndal Tube.</p>
+          <h3>Allow and install</h3>
+          <p>Android asks once before installing a file from outside the Play Store. Open the app, allow notifications if you want background progress, then paste a link or press search.</p>
         </div>
       </div>
 
@@ -191,12 +221,13 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <h2>Requirements</h2>
         <ul>
           <li>Android 5.0 (API 21) or newer</li>
-          <li>A working connection; the chunked downloader handles slow links better than a single stream</li>
+          <li>Notification permission on Android 13 and newer, for background download progress</li>
           <li>Free space for the file itself, roughly the size of the video</li>
+          <li>For 4K, a source that actually offers 4K and a phone that can play it</li>
         </ul>
 
         <h2>Licence and source</h2>
-        <p>Cryndal Tube is GPL-3.0. Source and build script: <a href="https://github.com/cryndal-software/cryndal-tube" rel="noopener">cryndal-software/cryndal-tube</a>. It builds with the plain Android SDK tools, no Gradle and no Android Studio.</p>
+        <p>Cryndal Tube is GPL-3.0. Source and issue tracker: <a href="https://github.com/cryndal-software/cryndal-tube" rel="noopener">cryndal-software/cryndal-tube</a>. It is a Kotlin and Jetpack Compose project built with Gradle; the release APK is built on GitHub Actions and signed with the Cryndal release key, the same key as the other Cryndal apps.</p>
       </div>
     </div>
   </section>
