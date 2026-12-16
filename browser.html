@@ -86,7 +86,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "fileSize": "3.3MB",
   "inLanguage": ["en", "bn", "vi", "id", "hi", "ur", "zh", "ar", "es", "pt", "ru", "fr", "tr", "ja", "ko", "de", "th", "ms", "tl", "it"],
   "description": "A free, open source Android browser with a built-in AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad and tracker blocking, dark mode, 20 languages, Material You theming, userscripts and extensions, a full encrypted backup and restore, and a password vault behind the phone lock. Pages are drawn by the Android System WebView, so the app stays small.",
-  "featureList": ["AI assistant with 72 providers, your own API key, model picker, thinking level, chat history, attachments, page context, prompt chips, AI search", "Userscripts from Tampermonkey, GreasyFork or a URL, extension zips, and ten built-in addons such as cookie banner auto-reject, YouTube ad and sponsor skip, return YouTube dislike, tracking and redirect cleaner", "Media detector per site listing every video, audio file and photo with play and download buttons", "Tab grid with live previews, filter box, close all, reopen closed tab, no tab limit", "Built-in video player: fit, fill, speed, audio tracks, software decoding", "YouTube and media download up to 1080p, size shown before download, background downloads", "Browser tools: auto-scroll, eye-care filter, reader mode, play in player, page screenshot, print/PDF, extract links", "Site panel: encrypted connection, ads and trackers blocked counter, block ads, JavaScript, images, desktop site, reader mode, view source, save offline, clear site cookies, copy link", "Read aloud, scan QR code, network log, resource sniffer, user-agent switch, find in page, orientation lock, text size, add to home screen, customise menu and bottom bar", "JavaScript dialogs, site permission prompts, data URL downloads", "Saved pages, history, bookmarks, incognito tabs, password vault behind phone lock with autofill, AES-256-GCM full backup with settings, profile, passwords, bookmarks, history, tabs and site logins, profile name and avatar, Material You theming, 20 languages, 4200+ ad and tracker host rules"],
+  "featureList": ["AI assistant with 72 providers, your own API key, model picker, thinking level, chat history, attachments, page context, prompt chips, AI search", "Userscripts from Tampermonkey, GreasyFork or a URL, extension zips, and ten built-in addons such as cookie banner auto-reject, YouTube ad and sponsor skip, return YouTube dislike, tracking and redirect cleaner", "Media detector per site listing every video, audio file and photo with play and download buttons", "Tab grid with live previews, filter box, close all, reopen closed tab, no tab limit", "Built-in video player: fit, fill, speed, audio tracks, software decoding", "YouTube and media download up to 1080p, size shown before download, background downloads", "Browser tools: auto-scroll, eye-care filter, reader mode, play in player, page screenshot, print/PDF, extract links", "Site panel: encrypted connection, ads and trackers blocked counter, block ads, JavaScript, images, desktop site, reader mode, view source, save offline, clear site cookies, copy link", "Read aloud, scan QR code, network log, resource sniffer, user-agent switch, find in page, orientation lock, text size, add to home screen, customise menu and bottom bar", "JavaScript dialogs, site permission prompts, website notifications with a per-site switch, data URL downloads", "Saved pages, history, bookmarks, incognito tabs, password vault behind phone lock with autofill, AES-256-GCM full backup with settings, profile, passwords, bookmarks, history, tabs and site logins, profile name and avatar, Material You theming, 20 languages, 4200+ ad and tracker host rules"],
   "url": "https://cryndal.xyz/browser",
   "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/download/v3.1.1/CryndalBrowser-3.1.1.apk",
   "installUrl": "https://cryndal.xyz/browser/download",
@@ -558,11 +558,19 @@ ol.steps li{margin:12px 0}
 
     <h3 style="margin-top:26px">3.1.1 — 16 December 2026</h3>
     <ul class="clean">
+      <li>Website notifications: sites can now ask to send notifications, with an Allow / Block
+        prompt. There is a Notifications switch in the site panel and one in Settings, the Android 13+
+        permission is requested when needed, tapping a notification opens its page, and notifications
+        from incognito tabs disappear with the tab.</li>
       <li>The interface now speaks 20 languages, picked in Settings: English, Bengali, Vietnamese,
         Indonesian, Hindi, Urdu, Chinese (Simplified), Arabic, Spanish, Portuguese, Russian, French,
         Turkish, Japanese, Korean, German, Thai, Malay, Filipino and Italian.</li>
-      <li>Every screen, the start page, the built-in player and the download notifications are
-        translated. Urdu and Arabic read right to left.</li>
+      <li>Every screen, the start page, the built-in player, the download notifications and the AI
+        prompt chips are translated. Urdu and Arabic read right to left.</li>
+      <li>Fixes: closing incognito tabs no longer wipes cookies and data of your normal tabs;
+        pull-to-refresh no longer fires while typing in the address bar or while find is open; the
+        bottom bar no longer hides itself by default; small buttons in the AI panel, the autofill
+        popup and the auto-scroll bar now get a full touch target.</li>
       <li>The 1.2 MB of language files are why the APK grows from 3.0 MB to 3.3 MB.</li>
       <li>Version code 311, same package and signing key as 3.1.0, so it installs over it and keeps
         your data.</li>
