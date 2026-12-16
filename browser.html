@@ -5,23 +5,23 @@
 if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cryndal Browser · AI Browser: Android browser with a built-in AI assistant</title>
-<meta name="description" content="Cryndal Browser is a free, open source Android browser with a built-in AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad blocking, dark mode, 20 languages, Material You theming, userscripts and extensions, and encrypted backup. No ads, no account, no tracking.">
+<title>Cryndal Browser · AI browser for Android with userscripts and addons</title>
+<meta name="description" content="Cryndal Browser is a free, open source Android browser with a userscript and extension engine (Tampermonkey, GreasyFork, extension .zip, ten built-in addons), a built-in AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad blocking, dark mode, 20 languages, Material You theming, userscripts and extensions, and encrypted backup. No ads, no account, no tracking.">
 <link rel="canonical" href="https://cryndal.xyz/browser">
 <link rel="alternate" hreflang="en" href="https://cryndal.xyz/browser">
 <link rel="alternate" hreflang="bn" href="https://cryndal.xyz/bn">
 <link rel="alternate" hreflang="x-default" href="https://cryndal.xyz/browser">
 <meta name="theme-color" content="#0b1020">
 <meta name="author" content="Cryndal Software">
-<meta name="keywords" content="Cryndal Browser, Cryndal, Android browser, AI browser, browser with AI assistant, media detector, YouTube downloader, YouTube video download, 1080p download, video downloader Android, Bengali browser, বাংলা ব্রাউজার, open source browser, MPL-2.0, APK download">
+<meta name="keywords" content="Cryndal Browser, Cryndal, Android browser, AI browser, browser with AI assistant, userscripts on Android, Tampermonkey alternative, GreasyFork, browser extensions Android, ad blocker userscript, media detector, YouTube downloader, YouTube video download, 1080p download, video downloader Android, Bengali browser, বাংলা ব্রাউজার, open source browser, MPL-2.0, APK download">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="googlebot" content="index, follow, max-image-preview:large">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cryndal Browser">
-<meta property="og:title" content="Cryndal Browser · AI Browser: Android browser with a built-in AI assistant">
-<meta property="og:description" content="Free, open source Android browser with an AI assistant that sees the page, a media detector for every video and audio file, YouTube and media download up to 1080p, built-in video player, tabs with live previews, ad blocking, dark mode, 20 languages. No ads, no account, no tracking.">
+<meta property="og:title" content="Cryndal Browser · AI browser for Android with userscripts and addons">
+<meta property="og:description" content="Free, open source Android browser with userscripts, extensions and ten built-in addons, an AI assistant that sees the page, a media detector for every video and audio file, YouTube and media download up to 1080p, built-in video player, tabs with live previews, ad blocking, dark mode, 20 languages. No ads, no account, no tracking.">
 <meta property="og:url" content="https://cryndal.xyz/browser">
 
 <meta property="og:image" content="https://cryndal.xyz/assets/og.png">
@@ -121,8 +121,10 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       "acceptedAnswer": { "@type": "Answer", "text": "The APK is about 3.3 MB. Cryndal does not ship a browser engine; pages are rendered by the Android System WebView that is already installed on the phone, so the app stays small and inherits engine security updates. The video player is ExoPlayer, which accounts for about 2 MB of that size." } },
     { "@type": "Question", "name": "Does it block ads?",
       "acceptedAnswer": { "@type": "Answer", "text": "It blocks requests to known advertising and tracking hosts such as doubleclick, googleadservices, taboola, outbrain and adsterra. The list is updated with the app, and blocking happens before the request leaves the phone." } },
-    { "@type": "Question", "name": "Can I use it in Bengali?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The interface is English by default and a complete Bengali translation is one tap away in Settings. English pages can also be translated to Bengali, off by default." } },
+    { "@type": "Question", "name": "Does it run userscripts and extensions?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open a .user.js file from Tampermonkey, GreasyFork or any link and the browser offers to install it, or import an extension .zip that injects page scripts or styles. Ten addons come built in, such as cookie banner auto-reject and YouTube ad and sponsor skip, each with its own switch." } },
+    { "@type": "Question", "name": "Can I use it in another language?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The interface comes in 20 languages picked in Settings: English, Bengali, Hindi, Urdu, Arabic, Chinese, Spanish, Portuguese, Russian, French, German, Turkish, Japanese, Korean, Vietnamese, Indonesian, Thai, Malay, Filipino and Italian. Pages can be translated to your language too, off by default." } },
     { "@type": "Question", "name": "Can I download YouTube videos with it?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. On a YouTube video page the download button lists the available qualities with file sizes, up to 1080p. High qualities are delivered as separate picture and sound tracks and are joined into one MP4 on the phone, so the file plays in any gallery or video app. No second app, account or converter site is needed." } },
     { "@type": "Question", "name": "Does it download video and audio from other sites?",
@@ -246,6 +248,7 @@ ol.steps li{margin:12px 0}
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html#apps">Apps</a>
+      <a href="#extensions">Addons</a>
       <a href="download.html">Download</a>
       <a href="index.html#why">Why Cryndal</a>
       <a href="bn">বাংলা</a>
@@ -262,15 +265,15 @@ ol.steps li{margin:12px 0}
   <div class="wrap">
     <div>
       <span class="tag">Free · Open source · Android</span>
-      <h1>Cryndal Browser · AI Browser: an Android browser with a built-in AI assistant</h1>
-      <p class="lead">Cryndal Browser is a free, open source Android browser with an AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, userscripts and extensions, ad blocking, dark mode, 20 languages, Material You theming, and a full encrypted backup. No ads, no tracking, no account.</p>
+      <h1>Cryndal Browser · AI browser with userscripts, addons and a media detector</h1>
+      <p class="lead">Cryndal Browser is a free, open source Android browser with a userscript and extension engine — install from Tampermonkey, GreasyFork or a link, import an extension <code>.zip</code>, or switch on one of ten built-in addons. It also has an AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad blocking, dark mode, 20 languages, Material You theming, and a full encrypted backup. No ads, no tracking, no account.</p>
       <div class="btns">
         <a class="btn primary" href="/browser/download">Download the APK</a>
         <a class="btn ghost" href="https://github.com/cryndal-software/cryndal-browser">Source code</a>
       </div>
       <p class="meta" style="margin:14px 0 0;font-size:14px;color:#9dc0f5">Version 3.1.1 · 3.3 MB · released 16 December 2026 · <a href="/browser/download" style="color:#dbe8ff">all download details</a></p>
       <div class="facts">
-        <span>Android 5.0+</span><span>3.3 MB</span><span>MPL-2.0</span><span>Video player</span><span>YouTube 1080p</span><span>No ads · No trackers</span>
+        <span>Android 5.0+</span><span>3.3 MB</span><span>Userscripts &amp; addons</span><span>MPL-2.0</span><span>Video player</span><span>YouTube 1080p</span><span>No ads · No trackers</span>
       </div>
     </div>
     <img class="appicon" src="assets/appicon-400-v3.png?v=6" alt="Cryndal Browser app icon" width="200" height="200" decoding="async">
@@ -370,6 +373,23 @@ ol.steps li{margin:12px 0}
   </div>
 </section>
 
+<section id="extensions">
+  <div class="wrap">
+    <h2>Add your own scripts: userscripts and extensions</h2>
+    <p class="sub">The part most Android browsers leave out. Cryndal runs the same <code>.user.js</code> files you already use on a desktop, imports extension <code>.zip</code> packages, and ships ten addons you can switch on in a second. No store, no account, no extra app.</p>
+    <div class="grid">
+      <div class="card"><div class="k">Userscripts</div><h3>Install from Tampermonkey, GreasyFork or a link</h3>
+        <p>Open a <code>.user.js</code> from Tampermonkey, GreasyFork or any link that ends in <code>.user.js</code> and the browser offers to install it. The script then runs only on the sites it matches, at document start, end or idle, exactly as it would on a computer.</p></div>
+      <div class="card"><div class="k">Extensions</div><h3>Import an extension <code>.zip</code></h3>
+        <p>Pick a <code>.zip</code> with a <code>manifest.json</code> and content scripts — the same package a desktop browser loads. Its page scripts and CSS run on the matching sites. An add-on that needs a background service tells you so instead of failing silently.</p></div>
+      <div class="card"><div class="k">Ten addons built in</div><h3>Switch on, nothing to install</h3>
+        <p>Cookie banner auto-reject, YouTube ad and sponsor skip, return YouTube dislike, tracking and redirect cleaner, unlock copy and paste, promo and overlay remover, YouTube background and 4x speed, GitHub code enhancer, AMOLED black booster, comfortable reading typography.</p></div>
+      <div class="card"><div class="k">Control</div><h3>One switch per script</h3>
+        <p>Every userscript and addon has its own switch, and the list filters by category. Nothing runs while JavaScript is off, and scripts get only the page they match — install the ones you trust.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
     <h2>Small app, complete browser</h2>
@@ -377,6 +397,8 @@ ol.steps li{margin:12px 0}
     <div class="grid">
       <div class="card"><div class="k">AI assistant</div><h3>Built-in AI with 72 providers</h3>
         <p>Choose from OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, DeepSeek and more. Bring your own API key, pick a model and thinking level. Chat history, attachments, page context, prompt chips, AI search on the start page. Your key stays on your phone.</p></div>
+      <div class="card"><div class="k">Userscripts</div><h3>Your own scripts, on a phone</h3>
+        <p>Install a <code>.user.js</code> from Tampermonkey, GreasyFork or a link, or import an extension <code>.zip</code>. Ten addons come built in, from cookie banner rejection to a YouTube sponsor skip. <a href="#extensions">See how it works</a>.</p></div>
       <div class="card"><div class="k">Media detector</div><h3>List every video, audio and photo on a page</h3>
         <p>Per-site panel shows all media found on the page with play and download buttons for each item.</p></div>
       <div class="card"><div class="k">Tab grid</div><h3>Live previews, filter, close all, reopen closed</h3>
@@ -510,9 +532,13 @@ ol.steps li{margin:12px 0}
 <section id="bn" class="bn">
   <div class="wrap">
     <h2>বাংলায় ক্রিন্ডাল ব্রাউজার</h2>
-    <p class="sub">অ্যান্ড্রয়েডের জন্য হালকা ও দ্রুত ব্রাউজার। পুরো অ্যাপ ২.৯ মেগাবাইট, বাংলা ইন্টারফেস,
+    <p class="sub">অ্যান্ড্রয়েডের জন্য হালকা ও দ্রুত ব্রাউজার। পুরো অ্যাপ ৩.৩ মেগাবাইট, ২০ ভাষার ইন্টারফেস,
       ট্যাব, বিজ্ঞাপন ব্লকার, ডাউনলোড ও রাতের মোড সব বিনামূল্যে। কোনো বিজ্ঞাপন নেই,
       কোনো ট্র্যাকিং নেই, অ্যাকাউন্টও লাগে না।</p>
+    <p class="sub">ইউজারস্ক্রিপ্ট ও এক্সটেনশন: Tampermonkey, GreasyFork বা যেকোনো লিংক থেকে
+      <code>.user.js</code> বসানো যায়, এক্সটেনশনের <code>.zip</code>-ও চলে, আর ১০টা অ্যাডঅন
+      আগে থেকেই আছে — কুকি ব্যানার বন্ধ, ইউটিউবের বিজ্ঞাপন স্কিপ, কপি-সিলেক্ট খোলা,
+      AMOLED কালো। প্রতিটার আলাদা সুইচ।</p>
     <p class="sub">বিল্ট-ইন AI অ্যাসিস্ট্যান্ট পেজটি পড়ে এবং আপনার প্রশ্নের জবাব দেয়। ৭২টি প্রোভাইডার, আপনার নিজস্ব API কী, মডেল বেছে নিন, চ্যাট ইতিহাস, ছবি বা ফাইল যোগ করুন, প্রম্প্ট চিপস (সারাংশ, মূল পয়েন্ট, সহজ ব্যাখ্যা, অনুবাদ), স্টার্ট পেজে AI সার্চ বক্স।</p>
     <p class="sub">ইউটিউবের ভিডিও ব্রাউজারের ভেতর থেকেই নামানো যায়, ১০৮০p পর্যন্ত, সাধারণ MP4
       ফাইল হিসেবে। অন্য সাইটের ভিডিও, অডিও আর ফাইলও একই ডাউনলোড তালিকায় আসে।</p>
@@ -535,8 +561,10 @@ ol.steps li{margin:12px 0}
       <p>About 3.3 MB. There is no bundled browser engine; pages are drawn by the Android System WebView already installed on the phone. About 2 MB of the download is the video player.</p></details>
     <details><summary>Does it block ads?</summary>
       <p>It blocks requests to known advertising and tracking hosts such as doubleclick, googleadservices, taboola, outbrain and adsterra. The list is updated with the app, and blocking happens before the request leaves the phone.</p></details>
-    <details><summary>Can I use it in Bengali?</summary>
-      <p>Yes. The interface is English by default and the Bengali translation is one tap away in Settings. English pages can also be translated to Bengali, off by default.</p></details>
+    <details><summary>Does it run userscripts and extensions?</summary>
+      <p>Yes. Open a <code>.user.js</code> from Tampermonkey, GreasyFork or any link and the browser offers to install it, or import an extension <code>.zip</code> that injects page scripts or styles. Ten addons are built in and each one has its own switch in <a href="#extensions">Addons</a>.</p></details>
+    <details><summary>Can I use it in another language?</summary>
+      <p>Yes. The interface comes in 20 languages, picked in Settings: English, Bengali, Hindi, Urdu, Arabic, Chinese, Spanish, Portuguese, Russian, French, German, Turkish, Japanese, Korean, Vietnamese, Indonesian, Thai, Malay, Filipino and Italian. Pages can be translated too, off by default.</p></details>
     <details><summary>Can I download YouTube videos with it?</summary>
       <p>Yes. Open the video, tap the download button and pick a quality, up to 1080p. High
         qualities are delivered as separate picture and sound tracks, which the app joins into one
