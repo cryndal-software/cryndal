@@ -13,7 +13,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Download Cryndal Browser 3.2.1 APK">
-<meta property="og:description" content="Cryndal Browser 3.2.1 for Android 5.0 and up: 3.4 MB, MPL-2.0, open source. Powerful ad blocker with filter lists, custom rules, popup and redirect protection, a redesigned video player with picture-in-picture and a quality picker, plus a built-in AI assistant with your own API key and 72 providers, a media detector, tab grid, browser tools, site panel, read aloud, QR scan, and YouTube downloads up to 1080p.">
+<meta property="og:description" content="Cryndal Browser 3.2.1 for Android 5.0 and up: 3.4 MB, MPL-2.0, open source. Powerful ad blocker with filter lists, custom rules, popup and redirect protection, a redesigned video player with picture-in-picture and a quality picker, plus a built-in AI assistant with your own API key and 72 providers, a media detector, tab grid, browser tools, site panel, read aloud, QR scan, and YouTube downloads up to 4K video and 320 kbps audio through Cryndal Tube.">
 <meta property="og:url" content="https://cryndal.xyz/browser/download">
 <meta property="og:image" content="https://cryndal.xyz/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -100,7 +100,7 @@ li{margin-bottom:8px}
 <main id="main">
   <div class="wrap">
     <h1>Download Cryndal Browser 3.2.1 APK</h1>
-    <p class="lead">Cryndal Browser 3.2.1 is a 3.4 MB AI browser for Android 5.0 and up. It has a built-in AI assistant that can read the page you have open, a media detector, tabs, a powerful ad blocker with filter lists, custom rules and popup/redirect protection, dark mode, 20 languages, a redesigned video player with picture-in-picture, rotation, a quality picker and codec info, and YouTube downloads up to 1080p through Cryndal Tube.</p>
+    <p class="lead">Cryndal Browser 3.2.1 is a 3.4 MB AI browser for Android 5.0 and up. It has a built-in AI assistant that can read the page you have open, a media detector, tabs, a powerful ad blocker with filter lists, custom rules and popup/redirect protection, dark mode, 20 languages, a redesigned video player with picture-in-picture, rotation, a quality picker and codec info, and YouTube downloads up to 4K video and 320 kbps audio through Cryndal Tube.</p>
     <p><a class="btn" href="https://github.com/cryndal-software/cryndal-browser/releases/download/v3.2.1/CryndalBrowser-3.2.1.apk" rel="noopener">Download CryndalBrowser-3.2.1.apk · 3.4 MB</a></p>
     <p style="font-size:14px;color:var(--muted);margin-top:10px">The button downloads the APK straight from GitHub Releases, no page in between.
       The same file is on the <a href="https://github.com/cryndal-software/cryndal-browser/releases/tag/v3.2.1" rel="noopener">v3.2.1 release page</a> if the direct link is blocked.</p>
@@ -120,7 +120,7 @@ li{margin-bottom:8px}
     <h2>What's new in 3.2.1</h2>
     <h3 style="font-size:17px;margin:22px 0 8px">3.2.1</h3>
     <ul>
-      <li><strong>YouTube downloads in Cryndal Tube:</strong> the download button on a YouTube video opens it in the Cryndal Tube app, which resolves streams up to 1080p and builds a standard MP4.</li>
+      <li><strong>YouTube downloads in Cryndal Tube:</strong> the download button on a YouTube video opens it in the Cryndal Tube app, which resolves streams up to 4K video and 320 kbps audio and builds a standard MP4.</li>
       <li><strong>Tube installer in the browser:</strong> if Cryndal Tube is missing, the browser finds its latest release on GitHub, downloads the APK with progress and size, checks the file and offers to install it, with retry and cancel. Older Skyble Tube helper installs are recognised too.</li>
       <li><strong>Player:</strong> YouTube and Netflix pages keep their own player instead of the built-in one taking over, and the YouTube download button is a compact round button.</li>
       <li>New Cryndal Tube labels and messages translated into all 20 languages.</li>
@@ -171,7 +171,7 @@ li{margin-bottom:8px}
       <li>New tab grid with page previews and a filter.</li>
       <li>Browser tools: auto-scroll, eye-care, reader mode, play in player, page screenshot, print to PDF, extract links.</li>
       <li>Site panel with an ad counter and per-site switches.</li>
-      <li>Keeps YouTube 1080p downloads, the built-in player, and the encrypted password vault.</li>
+      <li>Keeps page media downloads, the built-in player, and the encrypted password vault.</li>
       <li>Full encrypted backup, Material You, English and Bengali.</li>
     </ul>
 
@@ -188,9 +188,10 @@ li{margin-bottom:8px}
     <table>
       <tr><th>Internet</th><td>Load pages and download files.</td></tr>
       <tr><th>Network state</th><td>Know whether the phone is online, so a page can show a proper offline message.</td></tr>
-      <tr><th>Notifications</th><td>Show download progress and a finish notice, with a button to open the file.</td></tr>
+      <tr><th>Notifications</th><td>Show download progress and a finish notice, and deliver website notifications for sites you allow.</td></tr>
+      <tr><th>Foreground service (data sync)</th><td>Keeps downloads and the Tube helper download running while you switch apps or leave the browser.</td></tr>
       <tr><th>Read and write storage (Android 9 and older)</th><td>Save downloads to the shared Download folder and open the files you tap.</td></tr>
-      <tr><th>Install packages</th><td>Used to install app updates and the Cryndal Tube helper APK from inside the app.</td></tr>
+      <tr><th>Install packages</th><td>Used to install app updates from inside the app, and to install Cryndal Tube when a YouTube download needs it.</td></tr>
     </table>
 
     <h2>Check the file</h2>

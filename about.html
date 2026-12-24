@@ -116,7 +116,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <p>The code, the releases and the full commit history are public on GitHub: <a href="https://github.com/Mamun015" rel="noopener">github.com/Mamun015</a> is the personal account behind the projects, and <a href="https://github.com/cryndal-software" rel="noopener">github.com/cryndal-software</a> is where the apps are published.</p>
 
       <h2>Why these apps exist</h2>
-      <p>Most Android browsers are heavy, ask for an account, and still cannot save a video properly. Most downloaders are packed with ads or wrapped in a store listing that wants a cut. I wanted a browser that opens fast on a cheap phone, keeps the download alive when the signal drops, and plays the file it just saved. That became Cryndal Browser.</p>
+      <p>Most Android browsers are heavy, ask for an account, and still cannot save a video properly. Most downloaders are packed with ads or wrapped in a store listing that wants a cut. I wanted a browser that opens fast on a cheap phone, keeps the download alive when the signal drops, and plays the file it just saved. That became Cryndal Browser, which hands YouTube downloads to Cryndal Tube when you want them in up to 4K.
       <p>Cryndal Tube came from the same place: sometimes all you need is a link, a progress bar and a file in Downloads, without a second app watching everything you do.</p>
       <p>Cryndal Files is the third one: the file manager I kept installing and replacing, because most of them are either a store for other apps or cannot move a folder to a second phone without a cable or an account.</p>
       <p>Cryndal PDF is the newest. Paper still arrives as paper, and the phone is the scanner most people already own, so the app scans a page, reads and annotates a PDF, writes a new one and signs it, without sending any of it anywhere.</p>
@@ -130,9 +130,8 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       </ul>
 
       <h2>How they are built</h2>
-      <p>Cryndal Browser and Cryndal Tube are plain Java, built with the Android SDK build tools and a <code>build.sh</code> that runs from a terminal, with no Gradle and no Android Studio project. That is partly taste and partly necessity: those two are written on a phone, and a toolchain that needs a desktop would have stopped the work on day one.</p>
-      <p>Cryndal Files and Cryndal PDF came later and are written in Kotlin with Jetpack Compose, so they use Gradle the way most Android projects do. They follow the same rules: few dependencies, a small download, and no library that exists only to show a dialog.</p>
-      <p>Pages in the browser are drawn by the Android System WebView that is already on the phone. Shipping a second Chromium would add a hundred megabytes and a second set of security updates to keep track of. Using the system one means the app stays around three megabytes and inherits engine fixes with system updates.</p>
+      <p>All four apps are Kotlin and Jetpack Compose projects, built with Gradle and released by GitHub Actions. Cryndal Browser and Cryndal Tube started as plain Java built by a <code>build.sh</code> from a terminal; both now use Kotlin and Compose like Cryndal Files and Cryndal PDF. They follow the same rules: few dependencies, a small download, and no library that exists only to show a dialog.</p>
+      <p>Pages in the browser are drawn by the Android System WebView that is already on the phone. Shipping a second Chromium would add a hundred megabytes and a second set of security updates to keep track of. Using the system one means the app stays around three megabytes, 3.4 MB in 3.2.1, and inherits engine fixes with system updates.</p>
 
       <h2>Free, and open where it can be</h2>
       <p>Every app is free with no paid tier. Source is published where it does not put the work at risk: Cryndal Browser, Cryndal Files and Cryndal PDF are MPL-2.0, Cryndal Tube is GPL-3.0. Releases are plain APKs on GitHub, so the file you install is the file that was built, with no store review or repackaging in between.</p>
