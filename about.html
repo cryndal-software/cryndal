@@ -131,7 +131,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 
       <h2>How they are built</h2>
       <p>All four apps are Kotlin and Jetpack Compose projects, built with Gradle and released by GitHub Actions. Cryndal Browser and Cryndal Tube started as plain Java built by a <code>build.sh</code> from a terminal; both now use Kotlin and Compose like Cryndal Files and Cryndal PDF. They follow the same rules: few dependencies, a small download, and no library that exists only to show a dialog.</p>
-      <p>Pages in the browser are drawn by the Android System WebView that is already on the phone. Shipping a second Chromium would add a hundred megabytes and a second set of security updates to keep track of. Using the system one means the app stays around three megabytes, 3.4 MB in 3.2.1, and inherits engine fixes with system updates.</p>
+      <p>Pages in the browser are drawn by the Android System WebView that is already on the phone. Shipping a second Chromium would add a hundred megabytes and a second set of security updates to keep track of. Using the system one keeps the app smaller than a browser that ships its own engine and lets it inherit engine fixes with system updates. The 3.3.0 download is 8.5 MB, most of it the Media3 1.7.1 player with native FFmpeg decoders for 10-bit video, 5.1 surround audio and more formats.</p>
 
       <h2>Free, and open where it can be</h2>
       <p>Every app is free with no paid tier. Source is published where it does not put the work at risk: Cryndal Browser, Cryndal Files and Cryndal PDF are MPL-2.0, Cryndal Tube is GPL-3.0. Releases are plain APKs on GitHub, so the file you install is the file that was built, with no store review or repackaging in between.</p>
