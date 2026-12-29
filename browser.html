@@ -11,7 +11,8 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <link rel="alternate" hreflang="en" href="https://cryndal.xyz/browser">
 <link rel="alternate" hreflang="bn" href="https://cryndal.xyz/bn">
 <link rel="alternate" hreflang="x-default" href="https://cryndal.xyz/browser">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
 <meta name="author" content="Cryndal Software">
 <meta name="keywords" content="Cryndal Browser, Cryndal, Android browser, AI browser, browser with AI assistant, userscripts on Android, Tampermonkey alternative, GreasyFork, browser extensions Android, powerful ad blocker, filter lists, EasyList, popup blocker, redirect guard, media detector, Cryndal Watch, website change monitor, page monitor, site notifications, YouTube downloader, YouTube video download, 4K YouTube download, 320 kbps audio, Cryndal Tube, 10-bit video, 5.1 surround audio, video downloader Android, Bengali browser, বাংলা ব্রাউজার, open source browser, MPL-2.0, APK download">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -150,9 +151,9 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 }
 </script>
 
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 <style>
-:root{ --bg:#0b1020; --sky:#111a2e; }
+:root{ --bg:var(--ink); --sky:var(--panel); }
 body{background:var(--bg);color:var(--text);font-family:var(--font)}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--blue)}
@@ -168,11 +169,13 @@ a{color:var(--blue)}
   color:#8fb0e0;border:1px solid #2b4470;border-radius:999px;padding:5px 12px;margin-bottom:18px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px}
-.btn.primary{background:var(--grad);color:#06101f}
+.btn.primary{background:var(--grad);color:var(--on-grad)}
 .btn.primary:hover{filter:brightness(1.08)}
 .btn.ghost{border:1px solid #2b4470;color:var(--text)}
 .btn.ghost:hover{background:#122245}
 .hero .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14px;color:#8fb0e0}
+.hero .meta{margin:14px 0 0;font-size:14px;color:#9dc0f5}
+.hero .meta a{color:#dbe8ff}
 .hero .appicon{width:200px;height:200px;border-radius:44px;justify-self:center;
   box-shadow:0 24px 60px rgba(0,0,0,.55)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .appicon{width:150px;height:150px;border-radius:34px;order:-1}}
@@ -229,6 +232,21 @@ ol.steps li{margin:12px 0}
 .faq p{margin:10px 0 0;color:var(--muted)}
 
 .bn{direction:ltr}
+
+@media (prefers-color-scheme: light){
+  .hero{background:radial-gradient(900px 420px at 20% -10%,#dce8ff 0%,#eef4ff 55%,var(--bg) 100%);
+    color:var(--text)}
+  .hero p.lead{color:var(--muted)}
+  .hero .tag{color:#173ea8;border-color:#b6c9ea}
+  .btn.primary{color:var(--on-grad)}
+  .btn.ghost{border-color:#b6c9ea;color:var(--text)}
+  .btn.ghost:hover{background:#e8eefb}
+  .hero .facts{color:var(--muted)}
+  .hero .meta{color:var(--muted)}
+  .hero .meta a{color:var(--blue)}
+  .hero .appicon{box-shadow:0 24px 50px -18px rgba(15,35,70,.28)}
+  .shots a{background:#eef2f8}
+}
 </style>
 <meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
 <script type="application/ld+json">
@@ -286,7 +304,7 @@ ol.steps li{margin:12px 0}
         <a class="btn primary" href="/browser/download">Download the APK</a>
         <a class="btn ghost" href="https://github.com/cryndal-software/cryndal-browser">Source code</a>
       </div>
-      <p class="meta" style="margin:14px 0 0;font-size:14px;color:#9dc0f5">Version 3.4.0 · 8.6 MB · released 29 December 2026 · <a href="/browser/download" style="color:#dbe8ff">all download details</a></p>
+      <p class="meta">Version 3.4.0 · 8.6 MB · released 29 December 2026 · <a href="/browser/download">all download details</a></p>
       <div class="facts">
         <span>Android 5.0+</span><span>8.6 MB</span><span>Powerful ad blocker</span><span>Userscripts &amp; addons</span><span>Customizable bottom bar</span><span>Site notifications manager</span><span>Cryndal Watch</span><span>10-bit &amp; 5.1 player</span><span>Photo gallery &amp; audio player</span><span>MPL-2.0</span><span>YouTube 4K via Tube</span><span>No ads · No trackers</span>
       </div>
@@ -319,60 +337,6 @@ ol.steps li{margin:12px 0}
   </div>
 </section>
 
-<section id="new340">
-  <div class="wrap">
-    <h2>New in Cryndal Browser 3.4.0</h2>
-    <p class="sub">Version 3.4.0 puts the controls where you want them, gives site
-      notifications a proper manager, rebuilds autofill around multiple accounts and
-      exact-origin matching, and adds a real photo gallery and audio player.</p>
-    <div class="grid">
-      <div class="card"><div class="k">Customizable bottom bar</div><h3>2 to 8 buttons, your order</h3>
-        <p>Open Settings → Customize bottom bar to pick the buttons, move them up or down, or
-          add, remove and search from Back, Forward, New Tab, Home, Tabs and Menu — plus any
-          menu action as a direct button. Reset restores the default layout. A permanent hide
-          option moves Home, Tabs and Menu into a compact top bar with the download button and
-          live badges, and the AI shortcut follows the bar layout.</p></div>
-      <div class="card"><div class="k">Notifications manager</div><h3>Allow and block lists in one place</h3>
-        <p>A dedicated Website notifications screen lists allowed and blocked sites with
-          search. Add a site as allowed or blocked, change or reset any site, reset all,
-          choose the default behavior (ask per site or block all), send a test notification
-          and check permission status with shortcuts to system settings. An optional
-          background keep-alive runs while granted tabs are open.</p></div>
-      <div class="card"><div class="k">Multi-account autofill</div><h3>Pick the account, fill in one tap</h3>
-        <p>The autofill bar opens a picker sheet with avatars or monograms and a search box
-          when a site has four or more accounts. Fill username and password together or either
-          one alone, copy each value, show or hide the password, jump to Manage passwords, get
-          prompted to update an existing password and edit the username while saving.</p></div>
-      <div class="card"><div class="k">Exact-origin security</div><h3>Logins only go to their own origin</h3>
-        <p>Credentials match on exact scheme, host and port, blocking scheme downgrade,
-          subdomain and port mismatches. Legacy entries are limited to HTTPS port 443,
-          Chrome CSV imports and backup/restore keep distinct origins, and login-field
-          detection ignores search, newsletter, OTP and checkout fields.</p></div>
-      <div class="card"><div class="k">Photo gallery</div><h3>Full-screen viewer with zoom</h3>
-        <p>Tap a detected photo for a full-screen viewer with swipe between photos, pinch
-          and double-tap zoom, zoom reset, download and a clear load-error state. The media
-          picker also opens the first non-empty tab automatically.</p></div>
-      <div class="card"><div class="k">Inline audio player</div><h3>Play audio without leaving the page</h3>
-        <p>Detected audio files play inline with play/pause, previous and next track, a
-          seek bar, download, a full player and close controls. Audio MIME detection now
-          covers <code>.aac</code>, <code>.ogg</code>, <code>.opus</code>, <code>.wav</code>,
-          <code>.flac</code> and <code>.weba</code>.</p></div>
-      <div class="card"><div class="k">Downloads</div><h3>Blob URLs and strict filenames</h3>
-        <p>Blob URL downloads save through a cached object-URL hook with a fetch fallback,
-          MediaStore receives normalized MIME types, RFC 5987 <code>filename*</code> and
-          charset headers are parsed, and stream handling, cleanup and fallbacks are safer.
-          YouTube resolution now falls back across Android, VR, iOS, web embed, TV embed,
-          testsuite and mobile web clients with verification and format ranking.</p></div>
-      <div class="card"><div class="k">Search &amp; tabs</div><h3>Smarter suggestions and compact tab cards</h3>
-        <p>A focused empty address bar shows recent visited URLs. Suggestions match bookmarks
-          and history across every word, show clean URLs without the scheme or <code>www.</code>,
-          rank local matches from a 500-entry history before up to 8 remote suggestions and
-          appear only while the address field is focused. The tab switcher shows compact
-          Chrome-style cards with a 30dp header, globe or private badge, framed preview, a
-          48dp close target and live preview updates.</p></div>
-    </div>
-  </div>
-</section>
 
 <section id="adblock">
   <div class="wrap">
@@ -866,6 +830,61 @@ ol.steps li{margin:12px 0}
       <p>Android 5.0 and newer. Updates install over the previous version and keep your bookmarks, history and settings.</p></details>
     <details><summary>Where do I report a bug?</summary>
       <p>Open an issue on <a href="https://github.com/cryndal-software/cryndal-browser/issues">GitHub</a>. Say what you did, what you expected and what happened.</p></details>
+  </div>
+</section>
+
+<section id="new340">
+  <div class="wrap">
+    <h2>New in Cryndal Browser 3.4.0</h2>
+    <p class="sub">Version 3.4.0 puts the controls where you want them, gives site
+      notifications a proper manager, rebuilds autofill around multiple accounts and
+      exact-origin matching, and adds a real photo gallery and audio player.</p>
+    <div class="grid">
+      <div class="card"><div class="k">Customizable bottom bar</div><h3>2 to 8 buttons, your order</h3>
+        <p>Open Settings → Customize bottom bar to pick the buttons, move them up or down, or
+          add, remove and search from Back, Forward, New Tab, Home, Tabs and Menu — plus any
+          menu action as a direct button. Reset restores the default layout. A permanent hide
+          option moves Home, Tabs and Menu into a compact top bar with the download button and
+          live badges, and the AI shortcut follows the bar layout.</p></div>
+      <div class="card"><div class="k">Notifications manager</div><h3>Allow and block lists in one place</h3>
+        <p>A dedicated Website notifications screen lists allowed and blocked sites with
+          search. Add a site as allowed or blocked, change or reset any site, reset all,
+          choose the default behavior (ask per site or block all), send a test notification
+          and check permission status with shortcuts to system settings. An optional
+          background keep-alive runs while granted tabs are open.</p></div>
+      <div class="card"><div class="k">Multi-account autofill</div><h3>Pick the account, fill in one tap</h3>
+        <p>The autofill bar opens a picker sheet with avatars or monograms and a search box
+          when a site has four or more accounts. Fill username and password together or either
+          one alone, copy each value, show or hide the password, jump to Manage passwords, get
+          prompted to update an existing password and edit the username while saving.</p></div>
+      <div class="card"><div class="k">Exact-origin security</div><h3>Logins only go to their own origin</h3>
+        <p>Credentials match on exact scheme, host and port, blocking scheme downgrade,
+          subdomain and port mismatches. Legacy entries are limited to HTTPS port 443,
+          Chrome CSV imports and backup/restore keep distinct origins, and login-field
+          detection ignores search, newsletter, OTP and checkout fields.</p></div>
+      <div class="card"><div class="k">Photo gallery</div><h3>Full-screen viewer with zoom</h3>
+        <p>Tap a detected photo for a full-screen viewer with swipe between photos, pinch
+          and double-tap zoom, zoom reset, download and a clear load-error state. The media
+          picker also opens the first non-empty tab automatically.</p></div>
+      <div class="card"><div class="k">Inline audio player</div><h3>Play audio without leaving the page</h3>
+        <p>Detected audio files play inline with play/pause, previous and next track, a
+          seek bar, download, a full player and close controls. Audio MIME detection now
+          covers <code>.aac</code>, <code>.ogg</code>, <code>.opus</code>, <code>.wav</code>,
+          <code>.flac</code> and <code>.weba</code>.</p></div>
+      <div class="card"><div class="k">Downloads</div><h3>Blob URLs and strict filenames</h3>
+        <p>Blob URL downloads save through a cached object-URL hook with a fetch fallback,
+          MediaStore receives normalized MIME types, RFC 5987 <code>filename*</code> and
+          charset headers are parsed, and stream handling, cleanup and fallbacks are safer.
+          YouTube resolution now falls back across Android, VR, iOS, web embed, TV embed,
+          testsuite and mobile web clients with verification and format ranking.</p></div>
+      <div class="card"><div class="k">Search &amp; tabs</div><h3>Smarter suggestions and compact tab cards</h3>
+        <p>A focused empty address bar shows recent visited URLs. Suggestions match bookmarks
+          and history across every word, show clean URLs without the scheme or <code>www.</code>,
+          rank local matches from a 500-entry history before up to 8 remote suggestions and
+          appear only while the address field is focused. The tab switcher shows compact
+          Chrome-style cards with a 30dp header, globe or private badge, framed preview, a
+          48dp close target and live preview updates.</p></div>
+    </div>
   </div>
 </section>
 
