@@ -116,6 +116,19 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       "url": "https://cryndal.xyz/pdf",
       "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/download/v1.1/CryndalPDF-1.1.apk",
       "license": "https://www.mozilla.org/en-US/MPL/2.0/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Cryndal Code",
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "DeveloperApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "softwareVersion": "1.1.0",
+      "fileSize": "5.2MB",
+      "description": "Coding agent app with a local OpenCode runtime: providers, skills, team helpers, terminal dev tools and phone tools. No root, no proot, no account.",
+      "url": "https://cryndal.xyz/code",
+      "downloadUrl": "https://github.com/cryndal-software/Cryndal-Code/releases/download/v1.1.0/Cryndal-Code-1.1.0.apk",
+      "license": "https://opensource.org/license/mit"
     }
   ]
 }
@@ -148,7 +161,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     {
       "@type": "Question",
       "name": "What is the latest version?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Browser 3.4.0 (29 December 2026), Cryndal Tube 2.0 (13 December 2026), Cryndal Files 2.0 (7 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Browser 3.4.0 (29 December 2026), Cryndal Tube 2.0 (13 December 2026), Cryndal Files 2.0 (7 December 2026), Cryndal PDF 1.1 and Cryndal Code 1.1.0 (30 December 2026). Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
     },
     {
       "@type": "Question",
@@ -158,7 +171,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     {
       "@type": "Question",
       "name": "Can I build it myself?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. All four apps are Kotlin and Jetpack Compose projects. Cryndal Browser, Tube, Files and PDF build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. All five apps are Kotlin and Jetpack Compose projects. Cryndal Browser, Tube, Files, PDF and Code build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository." }
     }
   ]
 }
@@ -215,7 +228,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Apps</p>
-        <h2>Four apps today, built to be kept</h2>
+        <h2>Five apps today, built to be kept</h2>
         <p>Each one does a narrow job properly, installs from a single APK, and keeps working on old phones.</p>
       </div>
 
@@ -312,6 +325,27 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
             <a class="btn btn-primary btn-sm" href="pdf.html">Details</a>
             <a class="btn btn-ghost btn-sm" href="/pdf/download">Download APK</a>
             <span class="app-meta">MPL-2.0</span>
+          </div>
+        </article>
+        <article class="app-card">
+          <div class="app-top">
+            <img src="assets/code-icon.png" width="54" height="54" alt="" style="border-radius:14px" decoding="async" loading="lazy">
+            <div>
+              <h3>Cryndal Code</h3>
+              <span class="sub">Version 1.1.0 · 5.2 MB</span>
+            </div>
+          </div>
+          <p>A coding agent that lives on the phone: a local OpenCode runtime, your own providers, skills, team helpers, terminal dev tools and phone tools. No root, no proot, no account.</p>
+          <ul class="feat-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Local OpenCode runtime, no root or proot</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> OpenCode, Google, GPT Xiangphi, DKEY and custom providers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Plan and Build modes, skills, team helpers, memory</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Terminal dev tools, GitHub, phone tools, voice</li>
+          </ul>
+          <div class="app-foot">
+            <a class="btn btn-primary btn-sm" href="code.html">Details</a>
+            <a class="btn btn-ghost btn-sm" href="/code/download">Download APK</a>
+            <span class="app-meta">MIT</span>
           </div>
         </article>
       </div>
@@ -446,6 +480,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <a href="tube.html">Cryndal Tube</a>
         <a href="files.html">Cryndal Files</a>
         <a href="pdf.html">Cryndal PDF</a>
+        <a href="code.html">Cryndal Code</a>
         <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
       </div>
       <div class="foot-col">

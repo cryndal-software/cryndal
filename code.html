@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryndal Code — coding agent with a local OpenCode runtime on your phone</title>
+<meta name="description" content="Cryndal Code is a native Android coding agent app: a local OpenCode runtime, providers, skills, terminal dev tools, phone tools and voice. No root, no proot, no account. MIT, 5.2 MB.">
+<meta name="author" content="Cryndal Software">
+<link rel="canonical" href="https://cryndal.xyz/code">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
+<meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
+<meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
+<link rel="icon" href="favicon.ico?v=5" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=5">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=5">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=7">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cryndal">
+<meta property="og:title" content="Cryndal Code — code smarter, anywhere">
+<meta property="og:description" content="A local OpenCode runtime with a native Android UI: providers, skills, team helpers, terminal dev tools and phone tools. No root, no proot, no account.">
+<meta property="og:url" content="https://cryndal.xyz/code">
+<meta property="og:image" content="https://cryndal.xyz/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cryndal — big features in tiny Android apps">
+<meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cryndal Code",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Android 8.0+",
+  "softwareVersion": "1.1.0",
+  "fileSize": "5.2MB",
+  "url": "https://cryndal.xyz/code",
+  "downloadUrl": "https://github.com/cryndal-software/Cryndal-Code/releases/download/v1.1.0/Cryndal-Code-1.1.0.apk",
+  "codeRepository": "https://github.com/cryndal-software/Cryndal-Code",
+  "license": "https://opensource.org/license/mit",
+  "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.xyz/" },
+    { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://cryndal.xyz/#apps" },
+    { "@type": "ListItem", "position": 3, "name": "Cryndal Code", "item": "https://cryndal.xyz/code" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-96.png?v=4" alt="" width="32" height="32">
+      Cryndal
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="download.html">Download</a>
+      <a href="index.html#why">Why Cryndal</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="gh" href="https://github.com/cryndal-software/Cryndal-Code" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        Source
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Cryndal</a> / Cryndal Code</p>
+      <h1>Cryndal Code</h1>
+      <p>Code smarter, anywhere. A native Android client with a local OpenCode runtime on the phone: plan and build with an AI agent, use your own providers, run terminal dev tools, and keep files, skills and memory on the device.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="dl-box">
+        <img src="assets/code-icon.png" width="64" height="64" alt="" style="border-radius:16px" decoding="async" loading="lazy">
+        <div class="dl-text">
+          <h3>Version 1.1.0</h3>
+          <p>Android 8.0 and newer (arm64) · 5.2 MB · MIT</p>
+          <p class="mono">Cryndal-Code-1.1.0.apk</p>
+        </div>
+        <a class="btn btn-primary" href="/code/download" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+          Download APK
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Screens</p>
+        <h2>What it looks like</h2>
+      </div>
+      <div class="shots three gal">
+        <div class="shot"><img src="assets/shots/code-1.jpg" loading="lazy" alt="Cryndal Code home screen"></div>
+        <div class="shot"><img src="assets/shots/code-2.jpg" loading="lazy" alt="Cryndal Code drawer with chats and projects"></div>
+        <div class="shot"><img src="assets/shots/code-3.jpg" loading="lazy" alt="Providers screen"></div>
+        <div class="shot"><img src="assets/shots/code-4.jpg" loading="lazy" alt="Skills screen"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Features</p>
+        <h2>A coding agent that lives on the phone</h2>
+        <p>One APK, no root, no account, no subscription.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Local OpenCode runtime</h3>
+          <ul>
+            <li>OpenCode and Termux CLI tools install into the app's own data directory</li>
+            <li>No Ubuntu rootfs, no proot, no root</li>
+            <li>Background server with watchdog and auto restart</li>
+            <li>One-tap setup, runtime reset and startup smoke test</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Models and providers</h3>
+          <ul>
+            <li>OpenCode, Google, GPT Xiangphi, DKEY and custom OpenAI-compatible providers</li>
+            <li>Keep several providers connected at once</li>
+            <li>Provider search and a cheap small model for background work</li>
+            <li>Team helpers: up to 5 helpers work on parts of a task in parallel</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Agent and chat</h3>
+          <ul>
+            <li>Plan mode and Build mode with per-session permissions</li>
+            <li>Live Allow / Deny prompts for tool calls</li>
+            <li>Slash commands, file attachments, inline images</li>
+            <li>Voice input and read-aloud</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Terminal dev tools</h3>
+          <ul>
+            <li>Terminal console with a full shell</li>
+            <li>git, gh and other shell tools on the native runtime</li>
+            <li>GitHub sign in through gh for repos and pull requests</li>
+            <li>Remote devices: connect to an OpenCode server on your computer by QR code</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Skills, memory and projects</h3>
+          <ul>
+            <li>Bundled default skills seeded on first install, plus your own skills</li>
+            <li>Memory shelves: facts, rules and notes kept between sessions</li>
+            <li>Projects, Recents, Artifacts, scheduled tasks and usage</li>
+            <li>Backup and restore, export or import settings</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Phone tools</h3>
+          <ul>
+            <li>Notifications, clipboard, reminders, files and camera through the phone MCP bridge</li>
+            <li>Attached files are saved locally so the agent can inspect the original</li>
+            <li>In-app updater from GitHub Releases</li>
+            <li>Cloud look and mascot UI, dynamic colour, light and dark theme</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>From download to first chat</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Get the file</h3>
+          <p>Tap Download APK, then the download button on the next page; <code>Cryndal-Code-1.1.0.apk</code> saves straight from GitHub.</p>
+        </div>
+        <div class="step">
+          <h3>Allow the source</h3>
+          <p>Android warns about installs from outside the Play Store. Allow it for the app you downloaded with.</p>
+        </div>
+        <div class="step">
+          <h3>Set up the runtime</h3>
+          <p>Open Cryndal Code, let it install the runtime (needs internet), then connect a provider under AI &amp; Providers.</p>
+        </div>
+      </div>
+
+      <div class="prose" style="margin-top:34px">
+        <h2>Requirements</h2>
+        <ul>
+          <li>Android 8.0 (API 26) or newer, arm64</li>
+          <li>Internet for runtime setup and model requests</li>
+          <li>An API key or a connected provider account</li>
+        </ul>
+
+        <h2>Licence and source</h2>
+        <p>Cryndal Code is released under the MIT License, forked from OpenCode Mobile with the original copyright notice kept. The source is in <a href="https://github.com/cryndal-software/Cryndal-Code" rel="noopener">cryndal-software/Cryndal-Code</a>; it is a Kotlin and Jetpack Compose project built with Gradle.</p>
+
+        <h2>Known limits</h2>
+        <ul>
+          <li>Only arm64 phones are supported</li>
+          <li>The first setup downloads the runtime and needs a stable connection</li>
+          <li>An AI provider is required: the app has no bundled model</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-96.png?v=4" alt="" width="32" height="32">
+          Cryndal
+        </a>
+        <p>Small, fast Android apps from Cryndal Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Cryndal Browser</a>
+        <a href="tube.html">Cryndal Tube</a>
+        <a href="files.html">Cryndal Files</a>
+        <a href="pdf.html">Cryndal PDF</a>
+        <a href="code.html">Cryndal Code</a>
+        <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/cryndal-software/Cryndal-Code/releases" rel="noopener">All releases</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:contact.cryndal@gmail.com">contact.cryndal@gmail.com</a>
+        <a href="report.html">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cryndal Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+</body>
+<script src="assets/gallery.js?v=4" defer></script>
+</html>
