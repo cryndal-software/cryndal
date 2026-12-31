@@ -5,6 +5,7 @@ Brand home for the Cryndal Android app family.
 - **Site:** https://cryndal.xyz/
 - **Apps:** Cryndal Browser, Cryndal Tube, Cryndal Files, Cryndal PDF
 - **Contact:** contact.cryndal@gmail.com
+- **Brand policy:** https://github.com/cryndal-software/brand
 
 This repository only holds the landing site. Each app keeps its own repository.
 
