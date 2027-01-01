@@ -6,7 +6,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryndal Files — powerful file manager with turbo Wi-Fi sharing</title>
-<meta name="description" content="Full file manager in 10.3 MB with a built-in video and audio player, APK and split APK installer, hex editor, zip, 7z and RAR, plus turbo transfer over Wi-Fi Direct or a browser link. Free.">
+<meta name="description" content="Full file manager in 10.4 MB with a built-in video and audio player, video and APK thumbnails, APK and split APK installer, hex editor, zip, 7z and RAR, plus turbo transfer over Wi-Fi Direct or a browser link. Free.">
 <meta name="author" content="Cryndal Software">
 <link rel="canonical" href="https://cryndal.xyz/files">
 <meta name="robots" content="index, follow">
@@ -24,7 +24,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal Files — powerful file manager with turbo Wi-Fi sharing">
-<meta property="og:description" content="Browse, play, zip and inspect files, install APK and split bundles, then send a whole folder to another phone over Wi-Fi Direct, hotspot or a PC browser. 10.3 MB, no ads.">
+<meta property="og:description" content="Browse, play, zip and inspect files, install APK and split bundles, then send a whole folder to another phone over Wi-Fi Direct, hotspot or a PC browser. 10.4 MB, no ads.">
 <meta property="og:url" content="https://cryndal.xyz/files">
 <meta property="og:image" content="https://cryndal.xyz/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -41,11 +41,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
   "name": "Cryndal Files",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Android 5.0+",
-  "softwareVersion": "3.0.0",
-  "fileSize": "10.3MB",
-  "description": "Powerful file manager in 10.3 MB: internal storage and SD card, built-in video and audio player, APK and split APK installer, hex editor, archives, and turbo transfer over Wi-Fi Direct or a browser link.",
+  "softwareVersion": "3.0.1",
+  "fileSize": "10.4MB",
+  "description": "Powerful file manager in 10.4 MB: internal storage and SD card, built-in video and audio player, video and APK thumbnails, APK and split APK installer, hex editor, archives, and turbo transfer over Wi-Fi Direct or a browser link.",
   "url": "https://cryndal.xyz/files",
-  "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/download/v3.0.0/CryndalFiles-3.0.0.apk",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/download/v3.0.1/CryndalFiles-3.0.1.apk",
   "codeRepository": "https://github.com/cryndal-software/cryndal-files",
   "license": "https://www.mozilla.org/en-US/MPL/2.0/",
   "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
@@ -102,9 +102,9 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <div class="dl-box">
         <img src="assets/files-icon.png?v=2" width="64" height="64" alt="" style="border-radius:16px" decoding="async">
         <div class="dl-text">
-          <h3>Version 3.0.0</h3>
-          <p>Android 5.0 and newer · 10.3 MB · released 31 December 2026 · MPL-2.0</p>
-          <p class="mono">CryndalFiles-3.0.0.apk</p>
+          <h3>Version 3.0.1</h3>
+          <p>Android 5.0 and newer · 10.4 MB · released 1 January 2027 · MPL-2.0</p>
+          <p class="mono">CryndalFiles-3.0.1.apk</p>
         </div>
         <a class="btn btn-primary" href="/files/download" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
@@ -113,7 +113,39 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       </div>
 
       <div class="note" style="margin-top:18px">
-        <strong>Version 3.0.0</strong> is the media and APK update: a built-in video and audio player with FFmpeg decoding, an APK and split APK installer with a storage-wide scanner, a paged hex editor and AXML decoder, plus faster navigation. 10.3 MB, signed with the same Cryndal release key, and it installs over 2.0 and older builds. The <a href="https://github.com/cryndal-software/cryndal-files/releases/tag/v3.0.0" rel="noopener">release page</a> has the full notes and the SHA-256.
+        <strong>Version 3.0.1</strong> is the thumbnails and notifications update: video thumbnails with a play badge, APK icons straight from the package, app icon badges on <code>Android/data</code> and <code>Android/obb</code> folders, quieter task notifications while you stay in the app, and release changelogs inside the update dialog. 10.4 MB, signed with the same Cryndal release key, and it installs over 3.0.0 and older builds. The <a href="https://github.com/cryndal-software/cryndal-files/releases/tag/v3.0.1" rel="noopener">release page</a> has the full notes and the SHA-256.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">New in 3.0.1</p>
+        <h2>Thumbnails everywhere, quieter tasks</h2>
+        <p>A small update focused on what you see while browsing and what the notification bar does.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Video thumbnails</h3>
+          <p>Video files show a frame thumbnail with a play badge in both grid and list views, so you can spot the clip you want before opening it.</p>
+        </div>
+        <div class="card">
+          <h3>APK icons and app folders</h3>
+          <p>APK files show the app icon straight from the package. Folders under <code>Android/data</code>, <code>Android/obb</code> and <code>Android/media</code> show the matching app icon as a badge.</p>
+        </div>
+        <div class="card">
+          <h3>Steadier thumbnail cache</h3>
+          <p>Image, video and APK thumbnails share a bounded in-memory cache with a concurrency limit and failed-decode memo, so large folders scroll without stalls.</p>
+        </div>
+        <div class="card">
+          <h3>Quiet while you are in the app</h3>
+          <p>Copy, move, extract and compress tasks stay out of the notification bar while the app is open. The foreground notification comes back when the app goes to the background or you tap Background.</p>
+        </div>
+        <div class="card">
+          <h3>Changelog in the update dialog</h3>
+          <p>The update checker reads the GitHub release notes and shows what changed before you install. Long file tasks also hold a one-hour wake lock.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -177,8 +209,8 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 
         <div class="hl">
           <span class="tag">Size and privacy</span>
-          <h3>10.3 MB, Android 5.0 and up, nothing phoning home</h3>
-          <p>No ads, no analytics, no account, no cloud. Most of the 10.3 MB is the Media3 player and native FFmpeg decoders. The only outside request is the update check against GitHub, and transfers never leave your own network.</p>
+          <h3>10.4 MB, Android 5.0 and up, nothing phoning home</h3>
+          <p>No ads, no analytics, no account, no cloud. Most of the 10.4 MB is the Media3 player and native FFmpeg decoders. The only outside request is the update check against GitHub, and transfers never leave your own network.</p>
         </div>
       </div>
     </div>
@@ -375,11 +407,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <div class="steps">
         <div class="step">
           <h3>Get the file</h3>
-          <p>Tap Download APK, then the download button on the next page; <code>CryndalFiles-3.0.0.apk</code> saves straight from GitHub.</p>
+          <p>Tap Download APK, then the download button on the next page; <code>CryndalFiles-3.0.1.apk</code> saves straight from GitHub.</p>
         </div>
         <div class="step">
           <h3>Install and update</h3>
-          <p>3.0.0 installs over 2.0, 1.1 and 1.1-beta. Bookmarks, settings and files stay in place.</p>
+          <p>3.0.1 installs over 3.0.0, 2.0, 1.1 and 1.1-beta. Bookmarks, settings and files stay in place.</p>
         </div>
         <div class="step">
           <h3>Allow the source</h3>
