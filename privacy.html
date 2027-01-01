@@ -83,7 +83,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <p class="crumbs"><a href="index.html">Cryndal</a> / Privacy</p>
       <h1>Privacy</h1>
       <p>The short version: no analytics, no advertising SDKs, no account, and no server of ours that keeps your data. Nothing is sent unless a feature needs it, and this page names every case where something leaves the phone, who receives it, and how to stop it.</p>
-      <p class="mono" style="color:var(--muted-2);font-size:13px;margin-top:14px">Last updated 14 December 2026</p>
+      <p class="mono" style="color:var(--muted-2);font-size:13px;margin-top:14px">Last updated 1 January 2027</p>
     </div>
   </div>
 
@@ -100,37 +100,59 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <h2>Cryndal Browser</h2>
       <h3>Stored on the phone only</h3>
       <ul>
-        <li>Browsing history, bookmarks, open tabs, the speed dial and settings</li>
+        <li>Browsing history, bookmarks, open tabs, the speed dial, saved pages and settings</li>
         <li>Downloaded files, in your Downloads folder</li>
-        <li>Saved passwords, encrypted with AES-256-GCM using a key held in the Android Keystore. The list opens only after the phone lock and asks again after a minute away.</li>
+        <li>Saved passwords, encrypted with AES-256-GCM using a key held in the Android Keystore on Android 6.0 and newer. The list opens only after the phone lock and asks again after a minute away.</li>
+        <li>Knowledge Vault pages, highlights, notes and tags, in the app's private storage. The Vault is stored as local app data and is not separately encrypted on disk; private and incognito tabs are not saved to it.</li>
+        <li>FormFill profiles (up to 30) with name, email, phone, address, city, postal code and country, encrypted with AES-256-GCM using an Android Keystore key on Android 6.0 and newer. FormFill is unavailable on Android 5.0–5.1.</li>
+        <li>Web Apps entries (up to 100) and their names, icons and start addresses, stored locally.</li>
+        <li>Proxy settings; a proxy password is encrypted with Android Keystore on Android 6.0+ and is not stored on Android 5.0–5.1.</li>
+        <li>AI provider keys in an encrypted store: AES-256-GCM with Android Keystore on Android 6.0+, and an RSA-wrapped AES key on Android 5.0–5.1. Plaintext keys are not written.</li>
       </ul>
-      <p>None of this is sent to Cryndal. There is no sync server and no backup to us. An encrypted backup exists only if you export one yourself, with a passphrase you choose. Separately, your phone's own Android backup may copy some app data to your Google account; see <a href="#backup">your phone's backup</a>.</p>
+      <p>None of this is sent to Cryndal. There is no sync server and no backup to us. A manual encrypted backup exists only if you export one yourself, with a passphrase you choose. Separately, your phone's own Android backup may copy some app data to your Google account; see <a href="#backup">your phone's backup</a>.</p>
 
       <h3>Network requests the app makes</h3>
       <ul>
-        <li>The pages you open, through the Android System WebView</li>
-        <li>Search suggestions as you type. These are always requested from Google (<code>suggestqueries.google.com</code>), including when you have picked a different search engine for results.</li>
-        <li>Page translation to <code>translate.googleapis.com</code>, only when a page is translated. The text of the page leaves the phone at that moment, with no key and no account. Turning auto translate off stops it for ordinary browsing.</li>
-        <li>An update check against GitHub releases when the app opens and once an hour while it stays open. GitHub sees an ordinary HTTPS request, nothing about your browsing.</li>
+        <li>The pages you open, through the Android System WebView. HTTP sites are supported and show a warning on first visit per host.</li>
+        <li>Search suggestions as you type. These are always requested from Google (<code>suggestqueries.google.com</code>), even when you have picked another search engine for results.</li>
+        <li>Page translation to <code>translate.googleapis.com</code>, only when a page is translated. The text of the page leaves the phone at that moment, with no key and no account. Turning auto translate off stops it.</li>
+        <li>An update check against GitHub releases when the app opens and while it stays open. GitHub sees an ordinary HTTPS request, nothing about your browsing.</li>
+        <li>Filter-list updates when enabled. The ad blocker downloads subscribed lists from their providers, and GitHub release checks for updates; no browsing data is sent with them.</li>
         <li>Media you download: the app fetches the video or audio from the address the page itself uses, for example a <code>googlevideo.com</code> server for YouTube. That server sees the request from your phone. Nothing goes through us.</li>
-        <li>The AI assistant, but only when you use it. It is described below.</li>
+        <li>Link previews: when you long-press a link, the app fetches a preview directly from the target site from your phone, so that site sees your IP address. The request strips cookies and authentication headers, blocks private, local and loopback addresses, and does not allow HTTPS-to-HTTP downgrades.</li>
+        <li>FTP links use a direct plain FTP connection to the server you open (passive mode only, no FTPS/TLS upgrade).</li>
+        <li>When a proxy or Orbot (Tor) is enabled, WebView browsing and app downloads are routed through that proxy or through the local Orbot port (SOCKS5 9050 or HTTP 8118). The proxy or Tor operator can see connection metadata; the app does not provide Tor itself and needs Orbot installed and running.</li>
+        <li>The VPN directory only opens third-party provider apps or websites. Cryndal Browser has no built-in VPN and does not create a VPN tunnel; those providers handle their own data.</li>
+        <li>Web Apps load pages and same-origin PWA manifests through the normal WebView network, like any other tab.</li>
+        <li>The AI assistant, Research Desk and Vault AI, but only when you use them. They are described below.</li>
       </ul>
 
-      <h3>AI assistant</h3>
+      <h3>AI assistant, Research Desk and Vault AI</h3>
       <p>The assistant is off until you open it, and it talks only to the provider you choose in its settings: OpenAI, Google Gemini, Anthropic, OpenRouter, Groq, DeepSeek, Together, Mistral and others, or a local server such as Ollama on your own network. Cryndal has no AI server and never sees these requests.</p>
-      <p>What is sent to the provider you picked, at the moment you send a message:</p>
+      <p>What is sent to the provider you picked, at the moment you send a message or ask a question:</p>
       <ul>
         <li>Your prompt and the earlier messages of that chat</li>
-        <li>The readable text of the page you are on, up to about 6500 characters. This is on by default and can be switched off in the assistant.</li>
+        <li>Page context in the assistant: when page context is on (it is on by default in chat), the readable text of the active page up to about 6500 characters, with the page title and URL. It can be switched off in the assistant. General chat does not have a separate private-tab consent gate for page context, so switch it off when reading a private tab.</li>
         <li>Files or images you attach, either as text the app extracts or as the original image</li>
+        <li>Research Desk: text extracted from the open tabs you select (up to 8 tabs, up to 45,000 characters per source, limited by the token budget you choose). Private tabs require explicit consent before their text is sent.</li>
+        <li>Vault AI: saved pages and highlights you ask about (up to 8 entries per request)</li>
+        <li>An optional Cryndal Watch AI summary: the changed page text or diff when you request a summary</li>
         <li>Your API key for that provider, as the authorisation header of the request</li>
       </ul>
-      <p>What is not sent: your browsing history, bookmarks, saved passwords, downloads or a list of your files. Chat history stays on the phone.</p>
-      <p>Your API key is stored in the app's private settings on the phone. It is not sent anywhere except to the provider it belongs to. With a local Ollama server, nothing leaves your network at all.</p>
-      <p>Each provider has its own privacy policy and its own retention rules for prompts. Read the one for the provider you connect, because once the request leaves the phone it is between you and them. If you would rather nothing leaves the phone, do not use the assistant, or point it at a local server.</p>
+      <p>What is not sent: your browsing history, bookmarks, saved passwords, downloads or a list of your files. Chat history stays on the phone. Your API key is stored encrypted in the app's private storage (see above) and is not sent anywhere except to the provider it belongs to. With a local Ollama server, nothing leaves your network at all.</p>
+      <p>Each provider has its own privacy policy and its own retention rules for prompts. Read the one for the provider you connect, because once the request leaves the phone it is between you and them. If you would rather nothing leaves the phone, do not use the assistant, turn page context off, or point it at a local server.</p>
+
+      <h3>Cryndal Shield and FormFill</h3>
+      <p>Cryndal Shield runs local heuristic checks on the phone for known phishing patterns, lookalike Unicode and Punycode domains, brand impersonation, suspicious URL structure and raw-IP credential pages. It does not send URLs or browsing history to a third party and does not use a live cloud blocklist; a clean result is not a guarantee that a site is safe. A warning screen offers a safe way back, and FormFill is blocked on flagged sites.</p>
+      <p>FormFill stores profiles locally and fills fields only when you tap Fill on a trusted HTTPS page, and only for visible, same-origin fields. It never fills passwords, card numbers, IBAN, routing, SSN, OTP, PIN or captcha fields, and is blocked on plain HTTP, SSL-error pages, cross-origin forms and Shield-flagged sites. FormFill is unavailable on Android 5.0–5.1.</p>
+
+      <h3>Knowledge Vault, Web Apps, proxy and VPN links</h3>
+      <p>Knowledge Vault is a local library in the app's private storage. It is not separately encrypted on disk, but it is included in a manual encrypted backup only if you choose that category. Vault AI sends only the saved entries you ask about to your configured AI provider. Private tabs are not saved to the Vault.</p>
+      <p>Web Apps are standalone WebView windows stored on the phone, not installed APK apps. They load a site's own manifest and pages through the normal WebView network. No Cryndal server is involved.</p>
+      <p>Proxy credentials should be protected on the phone: the proxy password is encrypted with Android Keystore on Android 6.0+, and is not saved on Android 5.0–5.1. The VPN directory only opens third-party apps and websites; it is not a built-in VPN, and those providers have their own privacy policies.</p>
 
       <h3>What the browser blocks</h3>
-      <p>Known ad and tracker hosts, such as doubleclick, adsterra and taboola, are refused before they load. The block list is part of the app and does not phone home.</p>
+      <p>Ads and trackers are blocked by local filter lists and your own rules before requests load. The app's built-in seed rules do not phone home. When filter-list subscriptions are enabled, lists are fetched from their providers (with no browsing data attached).</p>
 
       <h2>Cryndal Tube</h2>
       <p>The app contacts the site a link belongs to, never Cryndal. Cryndal Tube 2.1.1 takes links from YouTube, Facebook, Instagram, TikTok and X. For YouTube it talks to YouTube and its API (<code>youtubei.googleapis.com</code>), and for the others to the site itself: <code>facebook.com</code> or <code>m.facebook.com</code>, <code>instagram.com</code>, <code>tiktok.com</code>.</p>
@@ -157,9 +179,9 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <p>The only network request is the update check, which asks GitHub for the latest release. No document, page image, file name or list of files leaves the phone, and there is no account, no cloud storage and no analytics.</p>
 
       <h2 id="backup">Your phone's backup</h2>
-      <p>Android has a backup feature of its own, separate from the encrypted export in Cryndal Browser. If backup is switched on in your phone's settings, Android may copy app data (settings, browsing history, bookmarks, open tabs, AI chat history and an AI provider key you entered) into the backup stored in your Google account. Cryndal never receives that copy and cannot read it. Saved passwords are excluded from it by the app's own backup rules.</p>
-      <p>To stop it, turn off backup in your phone's settings, or turn it off for the app. Cryndal Browser's own export is the encrypted file version and works with or without Android backup.</p>
-
+      <p>Android has a backup feature of its own, separate from the encrypted export in Cryndal Browser. If backup is switched on in your phone's settings, Android may copy remaining app data such as settings, browsing history, bookmarks, open tabs, AI chat history and some locally stored files into the backup stored in your Google account, depending on your phone's settings. Cryndal never receives that copy and cannot read it.</p>
+      <p>The app's own backup rules exclude the saved-password store, the AI API key store, internal preferences, the extensions store, WebView data and all databases from Android backup and device transfer. Saved passwords and AI keys are therefore not included. Encrypted FormFill or proxy data may still be copied as ciphertext in some cases, but its Android Keystore key is not backed up, so the ciphertext cannot be read on another device.</p>
+      <p>To stop Android backup, turn it off in your phone's settings, or turn it off for the app. Cryndal Browser's own manual export is separate: it is a passphrase-protected file encrypted with gzip and AES-256-GCM. The key derivation is PBKDF2-HMAC-SHA256 on Android 8.0+ and SHA1 on older versions, with 210,000 iterations. You choose what it carries (settings, profile and avatar, passwords, FormFill profiles, bookmarks and sites, history, tabs and AI chat, site logins and more), and the file stays on your phone until you move it.</p>
       <h2>What is never collected</h2>
       <ul>
         <li>No names, emails or phone numbers, because there is no sign-up</li>
@@ -169,7 +191,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       </ul>
 
       <h2>Permissions, and why</h2>
-      <p>Storage is used to save downloads and, in Cryndal Files, to read and change files you point it at; Android 11 and newer ask for "All files access" for that. The camera in Cryndal PDF is used for scanning and is opened only when you ask for it. The network permission is the point of a browser, of file transfer and of the update checks. Notifications and a foreground service keep download and transfer progress visible so you can cancel it. Nearby devices and Wi-Fi access are used to find the other phone for Wi-Fi Direct and to answer discovery on the local network. The install permission lets the browser and the file manager open an APK you downloaded, and lets the browser install its own update after you confirm. Location is not used to track you; older Android versions require it to scan for nearby Wi-Fi Direct devices. Nothing is requested that the visible features do not need, and no app asks for contacts or microphone.</p>
+      <p>Storage is used to save downloads and, in Cryndal Files, to read and change files you point it at; Android 11 and newer ask for "All files access" for that. The camera is opened only when you ask: for QR scanning in Cryndal Browser and for scanning pages in Cryndal PDF. The network permission is the point of a browser, of file transfer and of the update checks. Notifications and a foreground service keep download and site-notification progress visible so you can cancel or manage it. Nearby devices and Wi-Fi access are used to find the other phone for Wi-Fi Direct and to answer discovery on the local network. The install permission lets the browser and the file manager open an APK you downloaded, and lets the browser install its own update or the Cryndal Tube helper after you confirm. Location is not used to track you; older Android versions require it to scan for nearby Wi-Fi Direct devices. Nothing is requested that the visible features do not need, and no app asks for contacts or microphone.</p>
 
       <h2>Your choices</h2>
       <ul>
