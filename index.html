@@ -6,7 +6,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryndal — big features in tiny Android apps</title>
-<meta name="description" content="Small Android apps with full features: coding agent with a local OpenCode runtime (Cryndal Code), browser with 4K YouTube downloads via Cryndal Tube and page monitoring, video downloader, file manager with Wi-Fi transfer, PDF scanner. Free, no ads, no account.">
+<meta name="description" content="Small Android apps with full features: coding agent with a local OpenCode runtime (Cryndal Code), browser with 4K YouTube downloads via Cryndal Tube and page monitoring, video downloader, file manager with Wi-Fi transfer, PDF scanner and ButtonX hardware button remapping. Free, no ads, no account.">
 <meta name="author" content="Cryndal Software">
 <meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
 <meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
@@ -24,7 +24,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cryndal">
 <meta property="og:title" content="Cryndal — big features in tiny Android apps">
-<meta property="og:description" content="A coding agent with a local OpenCode runtime, a full browser with 4K YouTube downloads via Cryndal Tube and page monitoring, a video downloader, a powerful file manager with turbo Wi-Fi transfer, and a PDF scanner. All small, free, no ads.">
+<meta property="og:description" content="A coding agent with a local OpenCode runtime, a full browser with 4K YouTube downloads via Cryndal Tube and page monitoring, a video downloader, a powerful file manager with turbo Wi-Fi transfer, a PDF scanner and ButtonX hardware button remapping. All small, free, no ads.">
 <meta property="og:url" content="https://cryndal.xyz/">
 <meta property="og:image" content="https://cryndal.xyz/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -34,7 +34,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
 <meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cryndal — big features in tiny Android apps">
-<meta name="twitter:description" content="Coding agent with a local OpenCode runtime, browser with 4K YouTube downloads via Cryndal Tube and page monitoring, video downloader, file manager with turbo Wi-Fi transfer, PDF scanner. Tiny downloads, free, no ads.">
+<meta name="twitter:description" content="Coding agent with a local OpenCode runtime, browser with 4K YouTube downloads via Cryndal Tube and page monitoring, video downloader, file manager with turbo Wi-Fi transfer, PDF scanner, ButtonX button remapping. Tiny downloads, free, no ads.">
 
 <script type="application/ld+json">
 {
@@ -129,6 +129,19 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       "url": "https://cryndal.xyz/code",
       "downloadUrl": "https://github.com/cryndal-software/Cryndal-Code/releases/download/v1.1.0/Cryndal-Code-1.1.0.apk",
       "license": "https://opensource.org/license/mit"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ButtonX",
+      "operatingSystem": "Android 7.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "softwareVersion": "1.0.1",
+      "fileSize": "1.7MB",
+      "description": "Hardware button remapper in 1.7 MB: remap volume, power, camera, headset and OEM keys to flashlight, media, camera, lock screen, screenshot, an app or a shell command. Single, double, triple and long press, screen-off detection, Root or Shizuku, no notification.",
+      "url": "https://cryndal.xyz/buttonx",
+      "downloadUrl": "https://github.com/cryndal-software/ButtonX/releases/download/v1.0.1/ButtonX-1.0.1.apk",
+      "license": "https://www.mozilla.org/en-US/MPL/2.0/"
     }
   ]
 }
@@ -156,12 +169,12 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     {
       "@type": "Question",
       "name": "Will it work on my phone?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Android 5.0 or newer, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Android 5.0 or newer for Browser, Tube, Files and PDF, and Android 7.0 or newer for ButtonX and Cryndal Code, which covers almost everything still in use. The apps are light enough for 1 GB RAM phones; ButtonX also needs Root or Shizuku to read hardware keys." }
     },
     {
       "@type": "Question",
       "name": "What is the latest version?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cryndal Browser 3.4.1 (30 December 2026), Cryndal Code 1.1.0 (30 December 2026), Cryndal Tube 2.1.1 (31 December 2026), Cryndal Files 3.0.1 (1 January 2027) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
+      "acceptedAnswer": { "@type": "Answer", "text": "ButtonX 1.0.1 (24 December 2026), Cryndal Files 3.0.1 (1 January 2027), Cryndal Browser 3.4.1 (30 December 2026), Cryndal Code 1.1.0 (30 December 2026), Cryndal Tube 2.1.1 (31 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes." }
     },
     {
       "@type": "Question",
@@ -171,7 +184,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     {
       "@type": "Question",
       "name": "Can I build it myself?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. All five apps are Kotlin and Jetpack Compose projects. Cryndal Browser, Tube, Files, PDF and Code build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. All six apps are Kotlin and Jetpack Compose projects. Cryndal Browser, Tube, Files, PDF, Code and ButtonX build with Gradle like any other Android app, and every APK is built on GitHub Actions from the source in the repository." }
     }
   ]
 }
@@ -228,7 +241,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Apps</p>
-        <h2>Five apps today, built to be kept</h2>
+        <h2>Six apps today, built to be kept</h2>
         <p>Each one does a narrow job properly, installs from a single APK, and keeps working on old phones.</p>
       </div>
 
@@ -351,9 +364,30 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
             <span class="app-meta">MIT</span>
           </div>
         </article>
+        <article class="app-card">
+          <div class="app-top">
+            <img src="assets/buttonx-icon.png" width="54" height="54" alt="" style="border-radius:14px" decoding="async" loading="lazy">
+            <div>
+              <h3>ButtonX</h3>
+              <span class="sub">Version 1.0.1 · 1.7 MB</span>
+            </div>
+          </div>
+          <p>Remap the buttons your phone already has. Volume, power, camera, headset and OEM keys become flashlight, media, camera, lock screen, screenshot, an app or a shell command, with the screen off and no notification.</p>
+          <ul class="feat-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Any hardware key, including OEM AI keys</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Single, double, triple and long press, screen off too</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> Root or Shizuku, low-power evdev engine</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg> No persistent notification, anti-freeze keep-alive</li>
+          </ul>
+          <div class="app-foot">
+            <a class="btn btn-primary btn-sm" href="buttonx.html">Details</a>
+            <a class="btn btn-ghost btn-sm" href="/buttonx/download">Download APK</a>
+            <span class="app-meta">MPL-2.0</span>
+          </div>
+        </article>
       </div>
       <div class="note" style="margin-top:18px">
-        <strong>Latest release:</strong> Cryndal Files 3.0.1 (1 January 2027) adds video thumbnails with a play badge, APK icons from the package, app icon badges on <code>Android/data</code> and <code>Android/obb</code> folders, quieter task notifications while the app is open, and release changelogs in the update dialog. <strong>Also out:</strong> Cryndal Browser 3.4.1 (30 December 2026) with FTP browsing, an insecure HTTP warning and network-aware downloads; Cryndal Tube 2.1.1 (31 December 2026), a full rebuild with in-app search, 4K video and 320 kbps audio from five sites; and Cryndal Code 1.1.0 (30 December 2026), a coding agent with a local OpenCode runtime, your own providers, skills and phone tools. <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
+        <strong>New app:</strong> ButtonX 1.0.1 (24 December 2026), a hardware button remapper that turns volume, power, camera, headset and OEM keys into flashlight, media, camera, lock screen, screenshot, any app or a shell command, with single, double, triple and long press, screen-off detection through Root or Shizuku, no persistent notification and a 1.7 MB download. <strong>Latest release:</strong> Cryndal Files 3.0.1 (1 January 2027) adds video thumbnails with a play badge, APK icons from the package, app icon badges on <code>Android/data</code> and <code>Android/obb</code> folders, quieter task notifications while the app is open, and release changelogs in the update dialog. <strong>Also out:</strong> Cryndal Browser 3.4.1 (30 December 2026) with FTP browsing, an insecure HTTP warning and network-aware downloads; Cryndal Tube 2.1.1 (31 December 2026), a full rebuild with in-app search, 4K video and 320 kbps audio from five sites; and Cryndal Code 1.1.0 (30 December 2026), a coding agent with a local OpenCode runtime, your own providers, skills and phone tools. <strong>In the works:</strong> Cryndal Notes (plain notes that stay on the phone) and Cryndal Keyboard (Bengali first). No dates promised.
       </div>
     </div>
   </section>
@@ -385,7 +419,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <div class="feature">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6"/></svg></span>
           <h3>Source you can read</h3>
-          <p>Cryndal Browser is MPL-2.0. All four apps are Kotlin and Jetpack Compose projects that build with Gradle, and every release is built on GitHub Actions from the public source.</p>
+          <p>Cryndal Browser is MPL-2.0. All six apps are Kotlin and Jetpack Compose projects that build with Gradle, and every release is built on GitHub Actions from the public source.</p>
         </div>
       </div>
     </div>
@@ -397,7 +431,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <div class="stat"><b>4</b><span>apps released</span></div>
         <div class="stat"><b>8.7 MB</b><span>browser APK</span></div>
         <div class="stat"><b>0</b><span>trackers or accounts</span></div>
-        <div class="stat"><b>1</b><span>person behind the four apps</span></div>
+        <div class="stat"><b>1</b><span>person behind the six apps</span></div>
       </div>
     </div>
   </section>
@@ -447,11 +481,11 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         </details>
         <details>
           <summary>Will it work on my phone?</summary>
-          <p>Android 5.0 or newer for all four apps. They are light enough for 1 GB RAM phones.</p>
+          <p>Android 5.0 or newer for Browser, Tube, Files and PDF, and Android 7.0 or newer for Cryndal Code and ButtonX. They are light enough for 1 GB RAM phones.</p>
         </details>
         <details>
           <summary>What is the latest version?</summary>
-          <p>Cryndal Browser 3.4.1 (30 December 2026), Cryndal Code 1.1.0 (30 December 2026), Cryndal Tube 2.1.1 (31 December 2026), Cryndal Files 3.0.1 (1 January 2027) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes.</p>
+          <p>ButtonX 1.0.1 (24 December 2026), Cryndal Files 3.0.1 (1 January 2027), Cryndal Browser 3.4.1 (30 December 2026), Cryndal Code 1.1.0 (30 December 2026), Cryndal Tube 2.1.1 (31 December 2026) and Cryndal PDF 1.1. Each app has its own download page with the direct APK link, file size, SHA-256 and release notes.</p>
         </details>
         <details>
           <summary>What is new in Cryndal Browser 3.4.1?</summary>
@@ -459,7 +493,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         </details>
         <details>
           <summary>Can I build it myself?</summary>
-          <p>Yes. All four apps are Kotlin and Jetpack Compose projects and build with Gradle like any other Android app. Every APK is built on GitHub Actions from the source in the repository.</p>
+          <p>Yes. All six apps are Kotlin and Jetpack Compose projects and build with Gradle like any other Android app. Every APK is built on GitHub Actions from the source in the repository.</p>
         </details>
       </div>
     </div>
@@ -484,6 +518,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <a href="files.html">Cryndal Files</a>
         <a href="pdf.html">Cryndal PDF</a>
         <a href="code.html">Cryndal Code</a>
+        <a href="buttonx.html">ButtonX</a>
         <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
       </div>
       <div class="foot-col">

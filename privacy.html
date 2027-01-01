@@ -178,6 +178,15 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
       <p>The camera opens only when you start a scan. The page images are processed and saved as a PDF on the phone, and nothing is uploaded. PDFs you open, annotate or sign are read and written on the phone; the changes go into the file you save.</p>
       <p>The only network request is the update check, which asks GitHub for the latest release. No document, page image, file name or list of files leaves the phone, and there is no account, no cloud storage and no analytics.</p>
 
+      <h2>ButtonX</h2>
+      <p>ButtonX reads hardware key events on the phone through Root or Shizuku so it can run the action you mapped. Your mappings, settings and the activity log are stored on the phone only and are never uploaded.</p>
+      <ul>
+        <li><strong>Root or Shizuku</strong> is used to read input events and to run the privileged actions you choose: lock screen, screenshot, notification shade and shell commands.</li>
+        <li><strong>The accessibility service</strong> is an optional keep-alive that subscribes to zero UI events and reads no screen content.</li>
+        <li><strong>The update check</strong> asks GitHub for the latest release when the app opens. GitHub sees an ordinary HTTPS request, nothing else.</li>
+        <li><strong>Nothing else is sent.</strong> No analytics, no crash reporter, no advertising ID, no account.</li>
+      </ul>
+
       <h2 id="backup">Your phone's backup</h2>
       <p>Android has a backup feature of its own, separate from the encrypted export in Cryndal Browser. If backup is switched on in your phone's settings, Android may copy remaining app data such as settings, browsing history, bookmarks, open tabs, AI chat history and some locally stored files into the backup stored in your Google account, depending on your phone's settings. Cryndal never receives that copy and cannot read it.</p>
       <p>The app's own backup rules exclude the saved-password store, the AI API key store, internal preferences, the extensions store, WebView data and all databases from Android backup and device transfer. Saved passwords and AI keys are therefore not included. Encrypted FormFill or proxy data may still be copied as ciphertext in some cases, but its Android Keystore key is not backed up, so the ciphertext cannot be read on another device.</p>
@@ -232,6 +241,7 @@ if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal
         <a href="files.html">Cryndal Files</a>
         <a href="pdf.html">Cryndal PDF</a>
         <a href="code.html">Cryndal Code</a>
+        <a href="buttonx.html">ButtonX</a>
         <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
       </div>
       <div class="foot-col">

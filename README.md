@@ -3,7 +3,7 @@
 Brand home for the Cryndal Android app family.
 
 - **Site:** https://cryndal.xyz/
-- **Apps:** Cryndal Browser, Cryndal Tube, Cryndal Files, Cryndal PDF
+- **Apps:** Cryndal Browser, Cryndal Tube, Cryndal Files, Cryndal PDF, Cryndal Code, ButtonX
 - **Contact:** contact.cryndal@gmail.com
 - **Brand policy:** https://github.com/cryndal-software/brand
 
@@ -15,6 +15,8 @@ This repository only holds the landing site. Each app keeps its own repository.
 | Cryndal Tube | https://github.com/cryndal-software/skyble-tube |
 | Cryndal Files | https://github.com/cryndal-software/cryndal-files |
 | Cryndal PDF | https://github.com/cryndal-software/cryndal-pdf |
+| Cryndal Code | https://github.com/cryndal-software/Cryndal-Code |
+| ButtonX | https://github.com/cryndal-software/ButtonX |
 
 ## Pages
 
@@ -25,6 +27,8 @@ This repository only holds the landing site. Each app keeps its own repository.
 | `tube.html` | Cryndal Tube: features, install, intent API, licence |
 | `files.html` | Cryndal Files: download box, screenshots, transfer modes, notes |
 | `pdf.html` | Cryndal PDF: download box, screenshots, features, requirements |
+| `code.html` | Cryndal Code: download box, screenshots, features, install |
+| `buttonx.html` | ButtonX: download box, banner, features, install, requirements |
 | `about.html` | Story, rules the apps follow, how they are built |
 | `privacy.html` | Site and app privacy, in plain words |
 | `report.html` | Bug report form: pick an app, describe it, attach a file, leave an email |
@@ -36,7 +40,8 @@ This repository only holds the landing site. Each app keeps its own repository.
 - `assets/style.css` — the whole design. One file, no framework, no build step.
 - `assets/logo.png` — brand mark, 512 px, transparent background.
 - `assets/icon-192.png`, `assets/icon-512.png`, `assets/apple-touch-icon.png`, `favicon.ico` — site icons.
-- `assets/browser-icon.png`, `assets/tube-icon.png`, `assets/files-icon.png`, `assets/pdf-icon.png` — app icons.
+- `assets/browser-icon.png`, `assets/tube-icon.png`, `assets/files-icon.png`, `assets/pdf-icon.png`, `assets/code-icon.png`, `assets/buttonx-icon.png` — app icons.
+- `assets/buttonx-banner.jpg` — ButtonX artwork.
 - `assets/shots/1-4.png` — Cryndal Browser screenshots.
 - `assets/shots/files-1-5.png` — Cryndal Files screenshots.
 - `assets/shots/pdf-1-4.png` — Cryndal PDF screenshots.
